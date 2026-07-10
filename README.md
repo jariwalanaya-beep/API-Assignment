@@ -83,6 +83,55 @@ Databases:
 
 ---
 
+## Database Schema
+
+Fields marked with `*` contain sensitive data — these are what the ML classifier is trained to detect.
+
+```
+Supermarket Data Governance Platform
+│
+├── PostgreSQL (Structured / Transactional)
+│   ├── store       — store_id, name, location, manager_id
+│   ├── manager     — manager_id, name, email*, salary*, store_id
+│   ├── employee    — employee_id, name, email*, salary*, manager_id
+│   ├── customer    — customer_id, name, email*, phone*, address*
+│   ├── product     — product_id, name, category, price
+│   ├── supplier    — supplier_id, name, email*, phone*
+│   ├── inventory   — inventory_id, product_id, store_id, quantity
+│   ├── sales       — sale_id, customer_id, store_id, total, date
+│   └── payroll     — payroll_id, employee_id, bank_account*, ifsc*, salary*
+│
+├── MongoDB (Semi-structured documents)
+│   ├── customer_feedback  — free text reviews, sometimes contains phone/email*
+│   ├── hr_complaints      — employee grievances, may contain medical/PAN info*
+│   ├── support_tickets    — customer support chat logs*
+│   ├── emails             — internal comms, salary revisions, credentials leaks*
+│   └── audit_logs         — system access logs, IP addresses
+│
+├── Qdrant (Vector — embedded documents)
+│   ├── employee_handbook.pdf
+│   ├── security_policy.pdf
+│   ├── supplier_contract.pdf
+│   ├── store_sop.pdf
+│   └── payroll_policy.pdf
+│
+└── Neo4j (Graph — relationships)
+    ├── (Manager)-[:MANAGES]->(Employee)
+    ├── (Employee)-[:HAS_ACCESS_TO]->(Database)
+    ├── (Employee)-[:WORKS_AT]->(Store)
+    ├── (Supplier)-[:SUPPLIES]->(Product)
+    ├── (Customer)-[:PURCHASED]->(Product)
+    └── (Employee)-[:CREATED]->(Document)
+```
+
+**Why 4 databases?**  
+Each database type leaks sensitive data differently — SQL tables have structured fields,
+MongoDB has free text mixed with PII, Qdrant holds full documents with embedded secrets,
+and Neo4j reveals *who has access to what* (the risk relationship layer). The ML model
+needs to handle all 4 shapes.
+
+---
+
 ## Project Structure
 
 ```
