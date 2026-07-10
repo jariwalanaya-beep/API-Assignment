@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Dataset files (large — regenerate with dataset/generate_dataset.py)
+dataset/data/
+
+# Trained model weights & adapters (large — store in Drive/HuggingFace)
+ml/models/
+ml/outputs/
+ml/checkpoints/
+nlp/vectors/
+nlp/index/
+
+# Environment secrets
+.env
+*.env
+secrets.json
+config.local.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+phase0/phase0_report.json
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Claude internal
+.claude/
+.kilocode/
+ffbfgn
+
+# Phase 0 legacy dirs (replaced by setup/ and dataset/)
+phase0/
+phase1/

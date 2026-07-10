@@ -1,0 +1,6 @@
+psycopg2-binary
+pymongo
+qdrant-client
+neo4j
+ollama
+requests
