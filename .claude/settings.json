@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip3 install *)",
+      "Bash(python3 -m venv venv)",
+      "Bash(venv/bin/pip install *)"
+    ]
+  }
+}

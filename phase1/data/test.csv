@@ -1,0 +1,901 @@
+id,label,sensitivity_type,data_shape,source,text
+3598,1,pii,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""customer_name"": ""Pranit Karnik"", ""customer_email"": ""guhajoshua@example.net"", ""message"": ""Customer Pranit Karnik (guhajoshua@example.net) reported unauthorized charge of \u20b91135 on 348469873297582.""}"
+2474,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""Updated pricing for Staples category"", ""body"": ""Please review the attached report and share your feedback by EOD."", ""internal"": true}"
+4763,1,hr_medical,free_text,free_text,Mitali Halder (EMP7606) is on medical leave due to cardiac surgery.
+669,0,none,table_row,inventory,"product=Haldiram Namkeen, quantity=322, reorder_level=70, store=FreshCart Delhi"
+3972,0,none,table_row,store,"store=DailyNeeds Bengaluru, city=Mumbai, daily_orders=123, daily_revenue=₹68400.11"
+2654,0,none,table_row,product,"product_name=Pepsi 2L, category=Dairy, price=₹571.39, stock=340"
+4873,0,none,table_row,sales,"store=ValueMart Hyderabad, total=₹174.95, items=1, payment=UPI, date=2026-03-08"
+5086,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 3, ""products_mentioned"": [""Lays Classic 90g""], ""review"": ""Really liked Lays Classic 90g. Will buy again!""}"
+2783,0,none,table_row,sales,"store=QuickSave Pune, total=₹273.16, items=2, payment=UPI, date=2026-06-27"
+4644,1,govt_id,free_text,free_text,"Customer ID verification: Manbir Dasgupta, Aadhaar ending 5599, DOB 2001-07-13."
+1508,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 3, ""products_mentioned"": [""Pepsi 2L""], ""review"": ""Really liked Pepsi 2L. Will buy again!""}"
+5353,0,none,table_row,product,"product_name=Maggi Noodles, category=Snacks, price=₹643.73, stock=144"
+2746,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Anthony Sinha"", ""employee_id"": ""EMP1079"", ""complaint"": ""Employee Anthony Sinha (EMP1079) has filed a harassment complaint against their manager.""}"
+609,0,none,table_row,product,"product_name=Surf Excel 3kg, category=Household, price=₹998.46, stock=30"
+4016,0,none,table_row,product,"product_name=Aashirvaad Atta 5kg, category=Spices, price=₹766.28, stock=41"
+5971,0,none,table_row,store,"store=QuickSave Pune, city=Delhi, daily_orders=189, daily_revenue=₹78279.86"
+4431,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Watika Suri"", ""employee_id"": ""EMP3032"", ""complaint"": ""Watika Suri PAN NNNNN3835V mismatch in payroll system. Requires urgent correction.""}"
+3617,0,none,table_row,sales,"store=MegaStore Chennai, total=₹3016.39, items=7, payment=UPI, date=2026-05-21"
+4623,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 2, ""customer_name"": ""Anirudh Badami"", ""contact"": ""01081948422"", ""review"": ""My order of Britannia Bread was damaged. Call Anirudh Badami on 01081948422 for refund.""}"
+5815,1,pii,table_row,customer,"customer_name=Unnati Arya, email=tkunda@example.net, phone=9162776502, address=H.No. 01, Deol Street, Mirzapur 537592, govt_id=BBBBB8246R"
+1878,0,none,table_row,inventory,"product=Colgate MaxFresh, quantity=865, reorder_level=58, store=QuickSave Pune"
+2204,1,pii,table_row,supplier,"supplier=Tak-Nayak, contact_email=madanbhavini@balan.com, phone=04896846041, payment_terms=Net30, last_order=₹379965"
+1669,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""INSERT"", ""table"": ""store"", ""timestamp"": ""1983-10-14T07:03:36.880506"", ""ip"": ""192.168.2.58"", ""user_id"": ""USR668""}"
+4269,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""medium"", ""department"": ""operations"", ""issue"": ""The billing counter queue is too long on weekends.""}"
+2287,1,credentials,free_text,free_text,Please update your .env file. DB_PASSWORD=V#0Qxi#1Bk POS_API_KEY=api_key=02774ef31f4f4a0f907ffc32c78e4415
+4146,0,none,free_text,free_text,The weekly report for MegaStore Chennai is attached. Total revenue: ₹817476.
+3490,1,govt_id,free_text,free_text,"Customer ID verification: Saanvi Nagi, Aadhaar ending 8840, DOB 1961-03-09."
+5739,1,financial,free_text,free_text,"Tax deduction for Balvan Thakkar: gross ₹92097, TDS ₹9209, net ₹82887. PAN: ZZZZZ9982H."
+4933,0,none,free_text,free_text,The weekly report for FreshMart Andheri is attached. Total revenue: ₹729018.
+2589,0,none,free_text,free_text,The Beverages section promotion ends this Sunday. Mark down prices accordingly.
+1195,1,pii,free_text,free_text,Refund request from Isaac Prabhu (imangal@example.net). Amount ₹4601. Call on +916837803717 to confirm.
+865,1,credentials,free_text,free_text,The inventory API token expires today. New token: sk-c41b53b0b2bea58b071c69f0459332ab5d5009828a234d22
+175,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""phone"", ""status"": ""pending"", ""message"": ""Where is the loyalty points counter?""}"
+5027,0,none,table_row,product,"product_name=Tata Salt 1kg, category=Dairy, price=₹304.12, stock=206"
+2817,1,credentials,free_text,free_text,JWT secret rotated. New value: AKIA77W3ZCI3ZDFALPG3. Update all microservices.
+1030,1,pii,table_row,customer,"customer_name=Kai Shere, email=onkarpathak@example.com, phone=+918274383262, address=H.No. 634, Kade Circle, Noida-301464, govt_id=UUUUU7589E"
+3860,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 1, ""customer_name"": ""Wahab Hayer"", ""contact"": ""09748768057"", ""review"": ""I am Wahab Hayer, my number is 09748768057. Please call me about the Lays Classic 90g I bought.""}"
+2032,1,pii,free_text,free_text,Customer Aradhana Munshi has requested a call back. Their number is 01076926265 and email is zkrishnan@example.com.
+4000,1,credentials,free_text,free_text,New server access: ssh admin@182.49.34.29 password=^x7($87+o%MF#uWv
+4102,0,none,free_text,free_text,Product Haldiram Namkeen has been restocked. Current quantity: 236 units.
+2422,0,none,free_text,free_text,Inventory audit at FreshCart Delhi completed. No discrepancies found.
+3323,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""Updated pricing for Personal Care category"", ""body"": ""Please review the attached report and share your feedback by EOD."", ""internal"": true}"
+1922,0,none,table_row,product,"product_name=Surf Excel 3kg, category=Personal Care, price=₹845.37, stock=290"
+511,0,none,table_row,product,"product_name=Britannia Bread, category=Personal Care, price=₹895.82, stock=57"
+4773,1,credentials,free_text,free_text,Please update your .env file. DB_PASSWORD=M*d0*TUv*s POS_API_KEY=Bearer 51f6d9f5887b6853d427bf9a5cd71b38
+3057,1,financial,table_row,payroll,"employee=Maya Chopra, gross_salary=₹230557, bank_account=ABPE6076851640640, ifsc_code=HDFC0903473, pan=DDDDD8433K, tax_deducted=₹23055"
+900,1,pii,table_row,supplier,"supplier=Koshy LLC, contact_email=chandranvirk@koshy-chandran.com, phone=+919839122600, payment_terms=Net30, last_order=₹485293"
+3621,0,none,table_row,sales,"store=FreshCart Delhi, total=₹4514.01, items=12, payment=UPI, date=2026-03-11"
+842,1,pii,free_text,free_text,Customer Chaaya Dua has requested a call back. Their number is 03672097506 and email is vsrivastava@example.org.
+897,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""Updated pricing for Spices category"", ""body"": ""Please review the attached report and share your feedback by EOD."", ""internal"": true}"
+2299,0,none,table_row,store,"store=MegaStore Chennai, city=Hyderabad, daily_orders=201, daily_revenue=₹201962.61"
+4733,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Amruta Shetty"", ""employee_id"": ""EMP8062"", ""complaint"": ""Employee Amruta Shetty (EMP8062) has filed a harassment complaint against their manager.""}"
+2373,1,financial,free_text,free_text,Payroll update: Radha Ray increment from ₹89340 to ₹102740 effective next month.
+3741,1,pii,table_row,supplier,"supplier=Chandra, Garde and Sagar, contact_email=karanbakhshi@vasa-khurana.info, phone=+911835941234, payment_terms=Net30, last_order=₹138036"
+5105,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""employee"", ""exported_by"": ""Niharika Mannan"", ""exported_to_email"": ""khannagaurangi@example.org"", ""records_exported"": 37592, ""timestamp"": ""1995-01-28T01:03:45.593879"", ""ip"": ""187.142.58.125""}"
+4779,1,hr_medical,free_text,free_text,Salary hold for Anamika Sen (EMP4158) due to pending document verification.
+4690,1,pii,table_row,customer,"customer_name=Guneet Lal, email=deepa29@example.com, phone=5923426834, address=H.No. 97, Goswami Circle, Junagadh 287585, govt_id=YYYYY8567F"
+176,1,pii,free_text,free_text,Customer Brijesh Chokshi has requested a call back. Their number is 09966057798 and email is chandranjacob@example.org.
+372,0,none,table_row,store,"store=QuickSave Pune, city=Delhi, daily_orders=110, daily_revenue=₹346843.16"
+5516,0,none,table_row,product,"product_name=Surf Excel 3kg, category=Beverages, price=₹870.1, stock=123"
+3413,0,none,free_text,free_text,Training session for new point-of-sale system at ValueMart Hyderabad on 2026-07-03.
+4179,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""status"": ""open"", ""message"": ""Do you have Nestle KitKat on discount this week?""}"
+1149,1,financial,table_row,payroll,"employee=Janani Dalal, gross_salary=₹399959, bank_account=JEKW8074221203736, ifsc_code=HDFC0649571, pan=ZZZZZ1563Z, tax_deducted=₹39995"
+1530,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""chat"", ""status"": ""resolved"", ""message"": ""What are the store hours on Sunday?""}"
+690,0,none,table_row,product,"product_name=MDH Masala, category=Spices, price=₹69.16, stock=137"
+2933,1,pii,table_row,customer,"customer_name=Onkar Sathe, email=tripathiayush@example.com, phone=05912899512, address=H.No. 47, Sampath Path, Katni 183704, govt_id=284798011705"
+5279,0,none,free_text,free_text,Training session for new point-of-sale system at FreshCart Delhi on 2026-07-04.
+2675,0,none,free_text,free_text,Reminder: shift change for all billing staff at MegaStore Chennai from next Tuesday.
+4434,0,none,table_row,product,"product_name=Parle-G Biscuits, category=Staples, price=₹84.37, stock=213"
+409,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""hr_complaints"", ""exported_by"": ""Yadavi Tiwari"", ""exported_to_email"": ""rajata64@example.org"", ""records_exported"": 4149, ""timestamp"": ""1971-12-30T06:12:04.583478"", ""ip"": ""150.174.205.156""}"
+5977,1,pii,table_row,supplier,"supplier=Vora-Varughese, contact_email=nnadig@desai.com, phone=00954377661, payment_terms=Net30, last_order=₹390593"
+5524,1,credentials,free_text,free_text,JWT secret rotated. New value: AKIAHYSER4H4Q5NJ45HK. Update all microservices.
+3024,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Ishanvi Venkatesh"", ""employee_id"": ""EMP7362"", ""complaint"": ""Ishanvi Venkatesh PAN NNNNN4089L mismatch in payroll system. Requires urgent correction.""}"
+4796,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Hemang Butala"", ""employee_id"": ""EMP7167"", ""complaint"": ""Complaint by Hemang Butala: salary of \u20b9100920 not credited for February.""}"
+4604,0,none,table_row,sales,"store=DailyNeeds Bengaluru, total=₹2989.69, items=1, payment=UPI, date=2026-06-29"
+4178,1,govt_id,free_text,free_text,Please submit PAN card copy. Vedhika Dutta's PAN on record: PPPPP9345N.
+4147,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Frederick Sood"", ""employee_id"": ""EMP9984"", ""complaint"": ""Frederick Sood PAN HHHHH6034J mismatch in payroll system. Requires urgent correction.""}"
+110,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""status"": ""resolved"", ""message"": ""What are the store hours on Sunday?""}"
+3123,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""Vendor meeting scheduled for 2026-07-06"", ""body"": ""All price changes take effect from next billing cycle."", ""internal"": true}"
+5480,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""AWS key pair: Access=AKIASYSCTK4M7BMMWD7L, Secret=df692af40e252f95d60bbdcbefea5de2bbeb8576"", ""internal"": true}"
+1215,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""Monthly stock update for MegaStore Chennai"", ""body"": ""Vendor presentation at 3 PM in conference room B."", ""internal"": true}"
+2685,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""employee"", ""exported_by"": ""Jacob Sama"", ""exported_to_email"": ""issaccharan@example.net"", ""records_exported"": 41502, ""timestamp"": ""2010-04-19T23:42:57.241403"", ""ip"": ""219.229.253.76""}"
+4440,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""payroll"", ""exported_by"": ""Reva Ganguly"", ""exported_to_email"": ""pradhanbalhaar@example.net"", ""records_exported"": 25864, ""timestamp"": ""1977-03-21T13:05:45.648670"", ""ip"": ""143.225.242.200""}"
+3111,0,none,table_row,sales,"store=MegaStore Chennai, total=₹799.58, items=12, payment=UPI, date=2026-02-05"
+403,0,none,free_text,free_text,Meeting scheduled: quarterly review for Delhi region on 2026-07-01.
+2843,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""sales"", ""timestamp"": ""1977-04-04T12:02:06.311632"", ""ip"": ""192.168.3.48"", ""user_id"": ""USR550""}"
+866,1,financial,table_row,employee,"employee_name=Upma Verma, work_email=adeshpande@gera.org, salary=₹147430, bank_account=GIRG2948074268901, ifsc=ICIC0089676"
+4019,1,pii,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""customer_name"": ""Manan Narang"", ""customer_email"": ""tkant@example.net"", ""message"": ""My name is Manan Narang, email tkant@example.net. I have not received my refund of \u20b94117 yet.""}"
+5631,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""hr_complaints"", ""exported_by"": ""Hitesh Mandal"", ""exported_to_email"": ""dmurthy@example.net"", ""records_exported"": 43478, ""timestamp"": ""2023-08-18T02:50:33.302298"", ""ip"": ""180.25.178.71""}"
+4375,1,govt_id,free_text,free_text,"Customer ID verification: Balendra Shroff, Aadhaar ending 0921, DOB 1963-10-28."
+3941,1,pii,table_row,customer,"customer_name=Unnati Aggarwal, email=valanachiket@example.org, phone=5574125121, address=H.No. 01, Bora Chowk, Shimoga-576696, govt_id=QQQQQ2675F"
+1908,1,financial,table_row,payroll,"employee=Vivaan Johal, gross_salary=₹104008, bank_account=WQOQ9591905309458, ifsc_code=AXIS0228455, pan=JJJJJ2185J, tax_deducted=₹10400"
+102,0,none,table_row,sales,"store=FreshMart Andheri, total=₹4096.12, items=9, payment=UPI, date=2026-04-08"
+263,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""SELECT"", ""table"": ""inventory"", ""timestamp"": ""1980-08-08T10:28:38.164776"", ""ip"": ""192.168.3.50"", ""user_id"": ""USR845""}"
+3879,0,none,table_row,product,"product_name=Pepsi 2L, category=Personal Care, price=₹811.91, stock=329"
+3832,0,none,free_text,free_text,Meeting scheduled: quarterly review for Lucknow region on 2026-07-03.
+36,1,credentials,free_text,free_text,JWT secret rotated. New value: AKIAWDRBB7KHRZTGRM6Q. Update all microservices.
+4513,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""LOGOUT"", ""table"": ""sales"", ""timestamp"": ""1972-11-09T08:26:02.386232"", ""ip"": ""192.168.4.50"", ""user_id"": ""USR948""}"
+5542,0,none,table_row,product,"product_name=Britannia Bread, category=Beverages, price=₹51.46, stock=487"
+2454,0,none,table_row,product,"product_name=Nestle KitKat, category=Beverages, price=₹310.69, stock=284"
+1398,0,none,free_text,free_text,The weekly report for QuickSave Pune is attached. Total revenue: ₹409267.
+1459,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 3, ""customer_name"": ""Radhika Karnik"", ""contact"": ""+917333856836"", ""review"": ""I am Radhika Karnik, my number is +917333856836. Please call me about the Nestle KitKat I bought.""}"
+5328,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""customer"", ""exported_by"": ""Keya Kannan"", ""exported_to_email"": ""sinhavedhika@example.org"", ""records_exported"": 45187, ""timestamp"": ""2020-05-01T04:03:16.557901"", ""ip"": ""93.30.146.10""}"
+5855,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""medium"", ""department"": ""operations"", ""issue"": ""Need more trolleys at the entrance during peak hours.""}"
+3532,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""Server credentials \u2014 user: admin, password: ^D6z5Gb4%N \u2014 please update your config."", ""internal"": true}"
+5496,1,financial,table_row,payroll,"employee=Rachana Mander, gross_salary=₹18799, bank_account=ZTPF4832595748591, ifsc_code=PUNB0513563, pan=VVVVV5829H, tax_deducted=₹1879"
+1734,0,none,table_row,product,"product_name=MDH Masala, category=Snacks, price=₹80.7, stock=420"
+5728,0,none,table_row,product,"product_name=Britannia Bread, category=Staples, price=₹407.0, stock=72"
+5016,0,none,table_row,product,"product_name=Parle-G Biscuits, category=Dairy, price=₹935.89, stock=237"
+2727,1,hr_medical,free_text,free_text,Aarav Radhakrishnan (EMP8600) is on medical leave due to chemotherapy.
+2028,0,none,table_row,store,"store=FreshMart Andheri, city=Hyderabad, daily_orders=181, daily_revenue=₹370121.62"
+4304,0,none,table_row,sales,"store=ValueMart Hyderabad, total=₹2328.44, items=10, payment=UPI, date=2026-03-23"
+5622,1,pii,table_row,supplier,"supplier=Sood, Bhattacharyya and Baral, contact_email=mandadalaja@bumb.com, phone=+918225196429, payment_terms=Net30, last_order=₹324888"
+4674,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""low"", ""department"": ""logistics"", ""issue"": ""Canteen food quality has dropped this month.""}"
+4687,0,none,free_text,free_text,Product Lays Classic 90g has been restocked. Current quantity: 325 units.
+3797,1,hr_medical,free_text,free_text,HR Note: Barkha Chander has submitted a grievance regarding workplace unsafe conditions.
+2958,0,none,table_row,product,"product_name=MDH Masala, category=Beverages, price=₹663.79, stock=191"
+1115,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 2, ""customer_name"": ""Aradhana Murthy"", ""contact"": ""+917244472322"", ""review"": ""Contact me at +917244472322. Name: Aradhana Murthy. Issue with Parle-G Biscuits delivery.""}"
+4599,0,none,table_row,sales,"store=QuickSave Pune, total=₹3225.01, items=2, payment=UPI, date=2026-01-06"
+4896,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""Database password updated to: voqU1PocH5+8cX"", ""internal"": true}"
+3925,0,none,table_row,product,"product_name=Fortune Rice 5kg, category=Beverages, price=₹504.87, stock=302"
+1387,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Noah Nagy"", ""employee_id"": ""EMP4461"", ""complaint"": ""Noah Nagy PAN QQQQQ6988X mismatch in payroll system. Requires urgent correction.""}"
+1374,0,none,table_row,sales,"store=DailyNeeds Bengaluru, total=₹3278.42, items=6, payment=UPI, date=2026-05-07"
+126,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""product"", ""timestamp"": ""1992-04-06T17:04:45.764284"", ""ip"": ""192.168.3.71"", ""user_id"": ""USR309""}"
+186,0,none,table_row,product,"product_name=Tata Salt 1kg, category=Spices, price=₹356.99, stock=385"
+711,1,hr_medical,free_text,free_text,Triya Rege (EMP7652) is on medical leave due to cardiac surgery.
+2581,0,none,free_text,free_text,Meeting scheduled: quarterly review for Hyderabad region on 2026-07-03.
+5838,0,none,table_row,product,"product_name=Pepsi 2L, category=Household, price=₹48.64, stock=84"
+92,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 3, ""customer_name"": ""Aarush Kakar"", ""contact"": ""9349647935"", ""review"": ""I am Aarush Kakar, my number is 9349647935. Please call me about the Fortune Rice 5kg I bought.""}"
+5253,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""status"": ""open"", ""message"": ""What are the store hours on Sunday?""}"
+4812,0,none,table_row,store,"store=FreshCart Delhi, city=Lucknow, daily_orders=279, daily_revenue=₹478192.96"
+1070,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""phone"", ""status"": ""open"", ""message"": ""Do you have Parle-G Biscuits on discount this week?""}"
+4759,0,none,table_row,inventory,"product=Nestle KitKat, quantity=445, reorder_level=52, store=DailyNeeds Bengaluru"
+4013,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""Monthly stock update for QuickSave Pune"", ""body"": ""All price changes take effect from next billing cycle."", ""internal"": true}"
+1284,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 3, ""customer_name"": ""Naveen Sahota"", ""contact"": ""1422007227"", ""review"": ""My order of Haldiram Namkeen was damaged. Call Naveen Sahota on 1422007227 for refund.""}"
+406,1,credentials,free_text,free_text,JWT secret rotated. New value: api_key=13eb909136bb48b3838e484010b968a0. Update all microservices.
+1733,0,none,free_text,free_text,Please check the Fortune Rice 5kg stock levels at FreshMart Andheri and reorder if below minimum.
+671,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""medium"", ""department"": ""operations"", ""issue"": ""Need more trolleys at the entrance during peak hours.""}"
+4627,0,none,table_row,product,"product_name=Lays Classic 90g, category=Dairy, price=₹588.3, stock=143"
+4023,1,pii,free_text,free_text,Customer Guneet Grewal has requested a call back. Their number is 02074197537 and email is vaishnavi22@example.org.
+2123,1,pii,table_row,customer,"customer_name=Wazir Nanda, email=scontractor@example.org, phone=+917701533879, address=29/12, Thakkar Ganj, Jodhpur-400743, govt_id=738611511162"
+2830,0,none,table_row,inventory,"product=Lays Classic 90g, quantity=390, reorder_level=92, store=DailyNeeds Bengaluru"
+5203,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Logan Dhawan"", ""employee_id"": ""EMP4528"", ""complaint"": ""Logan Dhawan (EMP4528) is on medical leave due to surgery. Salary continuity requested.""}"
+1601,1,pii,table_row,supplier,"supplier=Jani-Chawla, contact_email=gnarain@goda.com, phone=3850833271, payment_terms=Net30, last_order=₹80219"
+1181,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""Database password updated to: #aL0V!xawCggCo"", ""internal"": true}"
+2242,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""customer"", ""exported_by"": ""Andrew Kothari"", ""exported_to_email"": ""pranavbumb@example.net"", ""records_exported"": 13625, ""timestamp"": ""1971-05-14T05:06:15.169572"", ""ip"": ""57.49.169.241""}"
+4860,0,none,table_row,product,"product_name=Parle-G Biscuits, category=Household, price=₹598.76, stock=131"
+5401,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 2, ""products_mentioned"": [""Colgate MaxFresh"", ""Haldiram Namkeen""], ""review"": ""Delivery was fast. Pepsi 2L was fresh.""}"
+942,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""payroll"", ""exported_by"": ""Maya Datta"", ""exported_to_email"": ""eshanakarpe@example.com"", ""records_exported"": 1178, ""timestamp"": ""2000-07-16T13:44:36.926445"", ""ip"": ""222.94.152.150""}"
+5129,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""phone"", ""status"": ""pending"", ""message"": ""Is Maggi Noodles in stock at ValueMart Hyderabad?""}"
+1449,1,hr_medical,free_text,free_text,HR Note: Warda Narayan has submitted a grievance regarding workplace harassment.
+2919,0,none,free_text,free_text,"New delivery schedule effective from next week. FreshMart Andheri — Monday, Wednesday, Friday."
+5826,0,none,table_row,store,"store=MegaStore Chennai, city=Pune, daily_orders=198, daily_revenue=₹61682.98"
+5897,0,none,table_row,sales,"store=DailyNeeds Bengaluru, total=₹4333.89, items=10, payment=UPI, date=2026-05-31"
+294,1,financial,table_row,payroll,"employee=Abhimanyu Ahluwalia, gross_salary=₹30279, bank_account=WDUS1765324483438, ifsc_code=AXIS0238264, pan=EEEEE6816D, tax_deducted=₹3027"
+1401,0,none,free_text,free_text,Customer satisfaction score for MegaStore Chennai this month: 86%.
+1494,0,none,table_row,sales,"store=QuickSave Pune, total=₹2802.65, items=9, payment=UPI, date=2026-01-23"
+4214,1,financial,free_text,free_text,Payroll update: Ekaja Sinha increment from ₹117075 to ₹134636 effective next month.
+4108,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""chat"", ""status"": ""pending"", ""message"": ""What are the store hours on Sunday?""}"
+4865,1,pii,table_row,customer,"customer_name=Jagvi Sen, email=indira15@example.com, phone=+913920908551, address=40/913, Chacko Zila, Surendranagar Dudhrej 190254, govt_id=222311678706"
+35,1,pii,free_text,free_text,Refund request from Lila Srivastava (balendra66@example.net). Amount ₹3670. Call on 6751857116 to confirm.
+4114,0,none,table_row,product,"product_name=Aashirvaad Atta 5kg, category=Spices, price=₹322.19, stock=185"
+5254,0,none,table_row,sales,"store=QuickSave Pune, total=₹4089.93, items=5, payment=UPI, date=2026-01-10"
+3882,1,financial,table_row,employee,"employee_name=Ayaan Shenoy, work_email=qdash@lall.biz, salary=₹390329, bank_account=QODV6907338210920, ifsc=SBIN0973111"
+174,0,none,table_row,product,"product_name=Haldiram Namkeen, category=Ready to Eat, price=₹612.15, stock=136"
+1438,0,none,table_row,product,"product_name=Maggi Noodles, category=Staples, price=₹896.78, stock=319"
+4167,1,pii,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""customer_name"": ""Charles Chaudhuri"", ""customer_email"": ""xbhat@example.com"", ""message"": ""My name is Charles Chaudhuri, email xbhat@example.com. I have not received my refund of \u20b94919 yet.""}"
+5730,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""sales"", ""timestamp"": ""1974-02-12T11:01:14.490079"", ""ip"": ""192.168.4.13"", ""user_id"": ""USR635""}"
+5924,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""hr_complaints"", ""exported_by"": ""Lekha Chakraborty"", ""exported_to_email"": ""fgrewal@example.org"", ""records_exported"": 41455, ""timestamp"": ""1979-08-16T13:09:28.197065"", ""ip"": ""43.142.138.113""}"
+420,0,none,table_row,product,"product_name=Parle-G Biscuits, category=Beverages, price=₹811.07, stock=271"
+1093,1,pii,free_text,free_text,"Loyalty member Mason Memon — contact: sridhardayamai@example.org, mobile: 3596653390. Redeeming 4917 points."
+4501,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""low"", ""department"": ""billing"", ""issue"": ""Need more trolleys at the entrance during peak hours.""}"
+3481,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""Vendor meeting scheduled for 2026-07-04"", ""body"": ""Vendor presentation at 3 PM in conference room B."", ""internal"": true}"
+2643,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""AWS key pair: Access=AKIARG4FKAHLH5X62CDK, Secret=05f6c46e027cf6b8ab83598d0d61ba80320dba61"", ""internal"": true}"
+47,0,none,free_text,free_text,Customer satisfaction score for ValueMart Hyderabad this month: 93%.
+1947,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""phone"", ""status"": ""open"", ""message"": ""Do you have Haldiram Namkeen on discount this week?""}"
+4250,0,none,free_text,free_text,The weekly report for FreshMart Andheri is attached. Total revenue: ₹529153.
+1408,1,pii,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""customer_name"": ""Fariq Savant"", ""customer_email"": ""odika81@example.org"", ""message"": ""My name is Fariq Savant, email odika81@example.org. I have not received my refund of \u20b94058 yet.""}"
+2854,1,financial,table_row,employee,"employee_name=Yutika Devi, work_email=imaharaj@pant.com, salary=₹251168, bank_account=FLLU7688155903081, ifsc=SBIN0242762"
+959,1,credentials,free_text,free_text,New server access: ssh admin@163.176.20.115 password=wycZ64wt1)fE0hzL
+3519,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""New promotion: MDH Masala at 20% off"", ""body"": ""All price changes take effect from next billing cycle."", ""internal"": true}"
+1059,0,none,table_row,sales,"store=MegaStore Chennai, total=₹4936.6, items=15, payment=UPI, date=2026-03-04"
+4787,1,pii,table_row,customer,"customer_name=Jeevika Setty, email=toorladli@example.net, phone=+910959351863, address=45/65, Char Zila, Varanasi-203173, govt_id=964486764979"
+2050,1,pii,free_text,free_text,Customer Neha Kumar has requested a call back. Their number is 3424912896 and email is farasdua@example.org.
+4243,1,hr_medical,free_text,free_text,Salary hold for Aarav Hegde (EMP8770) due to pending PF dispute.
+2308,1,financial,free_text,free_text,Payroll update: Pranav Keer increment from ₹277258 to ₹318846 effective next month.
+1351,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""Database password updated to: gheNa2+C&1*6$l"", ""internal"": true}"
+3898,0,none,free_text,free_text,Please check the Surf Excel 3kg stock levels at FreshCart Delhi and reorder if below minimum.
+4488,0,none,table_row,product,"product_name=Maggi Noodles, category=Dairy, price=₹438.63, stock=160"
+5750,1,pii,free_text,free_text,"Please update the record for Triya Sem: new address is 82/332, Behl Nagar, Anantapur 046740, phone 1326135427."
+5018,1,pii,free_text,free_text,"Loyalty member Abdul Sekhon — contact: jason02@example.net, mobile: +912184011845. Redeeming 3041 points."
+2122,1,financial,table_row,employee,"employee_name=Pavani Dora, work_email=deepa67@lal.com, salary=₹86507, bank_account=FMVQ1715160252986, ifsc=KOTK0900937"
+1023,0,none,table_row,sales,"store=DailyNeeds Bengaluru, total=₹1339.77, items=5, payment=UPI, date=2026-03-10"
+3633,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""hr_complaints"", ""exported_by"": ""Vedant Devi"", ""exported_to_email"": ""kiaansrivastava@example.net"", ""records_exported"": 35923, ""timestamp"": ""1972-03-15T23:44:41.040102"", ""ip"": ""215.135.118.131""}"
+3674,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""New POS system token: AKIA6PUOYCFECBQ6BW7R. Store in .env only."", ""internal"": true}"
+1598,1,pii,free_text,free_text,"Please update the record for Kiaan Chowdhury: new address is 001, Chad Road, Gopalpur-460737, phone 09842507966."
+2463,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 2, ""products_mentioned"": [""Surf Excel 3kg"", ""Britannia Bread""], ""review"": ""Store was clean and well-stocked. Amul Butter 500g available.""}"
+215,1,pii,table_row,customer,"customer_name=Shivani Bera, email=jeevika42@example.org, phone=5457056820, address=H.No. 70, Badami, Rajkot-356407, govt_id=362256471855"
+1533,1,hr_medical,free_text,free_text,HR Note: Kritika Luthra has submitted a grievance regarding workplace unsafe conditions.
+1419,1,financial,free_text,free_text,"Tax deduction for Balveer Pau: gross ₹495440, TDS ₹49544, net ₹445896. PAN: KKKKK5264B."
+3512,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""UPDATE"", ""table"": ""store"", ""timestamp"": ""1993-09-11T10:33:52.792695"", ""ip"": ""192.168.4.68"", ""user_id"": ""USR464""}"
+5429,0,none,free_text,free_text,The Snacks section promotion ends this Sunday. Mark down prices accordingly.
+4,0,none,free_text,free_text,Product Maggi Noodles has been restocked. Current quantity: 418 units.
+2836,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""Database password updated to: !2XuxIh_(eb(G*"", ""internal"": true}"
+1457,1,govt_id,free_text,free_text,"KYC update for employee Faris Balan: Aadhaar 823357044455, PAN ZZZZZ2920X."
+3469,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""hr_complaints"", ""exported_by"": ""Nilima Bhalla"", ""exported_to_email"": ""yashodharanarayanan@example.net"", ""records_exported"": 11832, ""timestamp"": ""1988-03-16T23:36:32.372886"", ""ip"": ""194.190.130.55""}"
+3505,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""payroll"", ""exported_by"": ""Yashasvi Sahni"", ""exported_to_email"": ""ramangautam@example.net"", ""records_exported"": 12131, ""timestamp"": ""2022-02-21T08:27:41.715596"", ""ip"": ""222.179.116.66""}"
+226,1,pii,free_text,free_text,"Loyalty member Samesh Venkataraman — contact: kabirdeshmukh@example.org, mobile: 00053922205. Redeeming 3092 points."
+3690,0,none,table_row,sales,"store=QuickSave Pune, total=₹4019.67, items=1, payment=UPI, date=2026-05-09"
+2639,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""phone"", ""status"": ""open"", ""message"": ""Do you have Fortune Rice 5kg on discount this week?""}"
+990,0,none,table_row,product,"product_name=Aashirvaad Atta 5kg, category=Dairy, price=₹672.99, stock=439"
+4454,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""Here is the new API key for the inventory system: sk-5aa769471c0d0ed87c2aa9a079f58b5424f4b104dad3bfdd"", ""internal"": true}"
+1116,0,none,free_text,free_text,Please check the Maggi Noodles stock levels at ValueMart Hyderabad and reorder if below minimum.
+4047,1,financial,table_row,employee,"employee_name=Aditya Kant, work_email=mandishita@chana.com, salary=₹302053, bank_account=ZWHH7504793036149, ifsc=KOTK0445143"
+2161,1,govt_id,free_text,free_text,Please submit PAN card copy. Bakhshi Batta's PAN on record: JJJJJ7231O.
+2606,1,pii,free_text,free_text,Customer Farhan Sami has requested a call back. Their number is +911211544485 and email is vedikamaharaj@example.org.
+3955,1,financial,table_row,payroll,"employee=Anika Kar, gross_salary=₹99772, bank_account=ENUC4340371524310, ifsc_code=SBIN0106678, pan=RRRRR5716K, tax_deducted=₹9977"
+3682,0,none,table_row,store,"store=DailyNeeds Bengaluru, city=Kolkata, daily_orders=97, daily_revenue=₹352260.6"
+4945,1,financial,table_row,employee,"employee_name=Yashica Gade, work_email=somanparth@kar-kothari.com, salary=₹22122, bank_account=RYBZ4808861125804, ifsc=SBIN0948918"
+4506,1,pii,table_row,customer,"customer_name=Isaiah Ranganathan, email=ajohal@example.com, phone=00465689698, address=688, Aggarwal Ganj, Alwar-793631, govt_id=601527311722"
+42,0,none,free_text,free_text,Customer satisfaction score for FreshCart Delhi this month: 81%.
+2615,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""Vendor meeting scheduled for 2026-07-07"", ""body"": ""Please review the attached report and share your feedback by EOD."", ""internal"": true}"
+3023,1,pii,table_row,customer,"customer_name=Kala Sankaran, email=zshenoy@example.com, phone=+911635924445, address=54, Wable Chowk, Ratlam 939897, govt_id=420822044843"
+4810,0,none,free_text,free_text,Training session for new point-of-sale system at ValueMart Hyderabad on 2026-07-01.
+4724,1,pii,table_row,customer,"customer_name=Bhavya Sengupta, email=wishikari@example.net, phone=+912689495427, address=33/69, Kala Circle, Tirupati-728195, govt_id=HHHHH4671C"
+5775,0,none,free_text,free_text,Inventory audit at DailyNeeds Bengaluru completed. No discrepancies found.
+3065,1,pii,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""customer_name"": ""Vaishnavi Chowdhury"", ""customer_email"": ""varenya72@example.com"", ""message"": ""My name is Vaishnavi Chowdhury, email varenya72@example.com. I have not received my refund of \u20b93232 yet.""}"
+2275,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""SELECT"", ""table"": ""sales"", ""timestamp"": ""1991-06-06T04:26:19.061790"", ""ip"": ""192.168.5.200"", ""user_id"": ""USR525""}"
+1900,1,financial,table_row,employee,"employee_name=Dhriti Panchal, work_email=tthakkar@boase.com, salary=₹31568, bank_account=DKQT3335286601385, ifsc=SBIN0603611"
+4404,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 3, ""customer_name"": ""Victor Sant"", ""contact"": ""9484249598"", ""review"": ""Contact me at 9484249598. Name: Victor Sant. Issue with Britannia Bread delivery.""}"
+2200,1,pii,free_text,free_text,"Please update the record for Samarth Varty: new address is 13/31, Bakshi Chowk, Katni-146723, phone 2440793110."
+2448,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""low"", ""department"": ""operations"", ""issue"": ""Canteen food quality has dropped this month.""}"
+2196,1,pii,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""customer_name"": ""Aadhya Raj"", ""customer_email"": ""talwareesha@example.com"", ""message"": ""Customer Aadhya Raj (talwareesha@example.com) reported unauthorized charge of \u20b9390 on 2228536247990521.""}"
+1050,0,none,table_row,sales,"store=FreshMart Andheri, total=₹912.52, items=1, payment=UPI, date=2026-06-22"
+5177,0,none,table_row,sales,"store=ValueMart Hyderabad, total=₹67.79, items=3, payment=UPI, date=2026-05-31"
+2021,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 2, ""products_mentioned"": [""Nestle KitKat""], ""review"": ""Really liked Nestle KitKat. Will buy again!""}"
+4743,0,none,table_row,inventory,"product=Tata Salt 1kg, quantity=97, reorder_level=91, store=FreshMart Andheri"
+1446,0,none,table_row,product,"product_name=Haldiram Namkeen, category=Ready to Eat, price=₹267.51, stock=280"
+1777,1,financial,free_text,free_text,"Vendor payment of ₹90059 pending for Sunder, Joshi and Chawla. Bank: ABHW6385646149745, IFSC: HDFC0641910."
+2865,1,financial,free_text,free_text,"Vendor payment of ₹49966 pending for Gole-Sahni. Bank: JGHY6975755460683, IFSC: HDFC0897873."
+1495,1,financial,free_text,free_text,"Vendor payment of ₹284991 pending for Mohanty-Lalla. Bank: HQVK2778956133718, IFSC: SBIN0642570."
+2635,0,none,table_row,product,"product_name=Aashirvaad Atta 5kg, category=Household, price=₹861.65, stock=220"
+3167,1,financial,table_row,payroll,"employee=Zilmil Mall, gross_salary=₹81814, bank_account=STKD5421447732449, ifsc_code=ICIC0177495, pan=IIIII3622C, tax_deducted=₹8181"
+275,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Eshana Nanda"", ""employee_id"": ""EMP3274"", ""complaint"": ""Employee Eshana Nanda (EMP3274) has filed a harassment complaint against their manager.""}"
+2453,1,financial,free_text,free_text,Sanaya Dube's salary of ₹83719 to be credited to account HEMP1485819701501 (IFSC: PUNB0843686) by 5th.
+4802,0,none,free_text,free_text,Inventory audit at ValueMart Hyderabad completed. No discrepancies found.
+3753,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""hr_complaints"", ""exported_by"": ""Frederick Parsa"", ""exported_to_email"": ""baghyawati49@example.com"", ""records_exported"": 18242, ""timestamp"": ""1972-01-09T15:52:33.792583"", ""ip"": ""202.164.51.240""}"
+2819,1,pii,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""customer_name"": ""Jonathan Behl"", ""customer_email"": ""kritika56@example.net"", ""message"": ""Customer Jonathan Behl (kritika56@example.net) reported unauthorized charge of \u20b9153 on 4130597253324970735.""}"
+28,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 3, ""products_mentioned"": [""Parle-G Biscuits"", ""Aashirvaad Atta 5kg""], ""review"": ""Really liked Parle-G Biscuits. Will buy again!""}"
+638,0,none,free_text,free_text,"New delivery schedule effective from next week. MegaStore Chennai — Monday, Wednesday, Friday."
+2202,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""status"": ""resolved"", ""message"": ""How do I track my order?""}"
+2237,0,none,table_row,store,"store=FreshMart Andheri, city=Mumbai, daily_orders=228, daily_revenue=₹346064.57"
+5379,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""customer"", ""exported_by"": ""Hredhaan Sandal"", ""exported_to_email"": ""auroradiya@example.org"", ""records_exported"": 18860, ""timestamp"": ""1972-08-25T04:21:56.403510"", ""ip"": ""102.72.250.139""}"
+2557,0,none,table_row,inventory,"product=Britannia Bread, quantity=620, reorder_level=33, store=QuickSave Pune"
+5876,0,none,free_text,free_text,Inventory audit at ValueMart Hyderabad completed. No discrepancies found.
+3627,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""Server credentials \u2014 user: admin, password: kQ7QQvh^4_ \u2014 please update your config."", ""internal"": true}"
+5998,1,hr_medical,free_text,free_text,Salary hold for Girindra Tak (EMP2258) due to pending document verification.
+2318,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Veer Sharma"", ""employee_id"": ""EMP9400"", ""complaint"": ""Veer Sharma (EMP9400) is on medical leave due to diabetes. Salary continuity requested.""}"
+3814,1,pii,table_row,customer,"customer_name=Maya Yohannan, email=chamansinghal@example.net, phone=3998161538, address=83, Chakrabarti Chowk, Sambalpur 737260, govt_id=613623347040"
+2114,1,pii,table_row,customer,"customer_name=Siya Rattan, email=aadhyaghosh@example.com, phone=+914771157873, address=H.No. 61, Dugar Marg, Unnao-671387, govt_id=WWWWW5556G"
+2273,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Vedhika Tripathi"", ""employee_id"": ""EMP3137"", ""complaint"": ""Vedhika Tripathi PAN GGGGG5188A mismatch in payroll system. Requires urgent correction.""}"
+60,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""status"": ""pending"", ""message"": ""Is Colgate MaxFresh in stock at FreshMart Andheri?""}"
+5005,0,none,table_row,product,"product_name=Haldiram Namkeen, category=Personal Care, price=₹911.53, stock=20"
+2844,0,none,table_row,store,"store=QuickSave Pune, city=Jaipur, daily_orders=297, daily_revenue=₹387659.82"
+3906,1,pii,table_row,customer,"customer_name=Vasudha Patla, email=kotharidaksh@example.net, phone=04185203971, address=04/433, Patla Nagar, Ballia 993409, govt_id=247078937987"
+2294,0,none,table_row,product,"product_name=Surf Excel 3kg, category=Ready to Eat, price=₹560.46, stock=448"
+4435,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 2, ""products_mentioned"": [""Surf Excel 3kg"", ""Haldiram Namkeen"", ""Nestle KitKat""], ""review"": ""Really liked Surf Excel 3kg. Will buy again!""}"
+3974,0,none,table_row,inventory,"product=Pepsi 2L, quantity=520, reorder_level=62, store=MegaStore Chennai"
+4271,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""SELECT"", ""table"": ""store"", ""timestamp"": ""1996-02-26T04:14:08.555785"", ""ip"": ""192.168.5.195"", ""user_id"": ""USR180""}"
+1117,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""Monthly stock update for DailyNeeds Bengaluru"", ""body"": ""Vendor presentation at 3 PM in conference room B."", ""internal"": true}"
+2804,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""customer"", ""exported_by"": ""Wazir Kalita"", ""exported_to_email"": ""twarrior@example.net"", ""records_exported"": 40798, ""timestamp"": ""1970-08-05T01:16:13.203746"", ""ip"": ""24.78.197.164""}"
+5760,0,none,table_row,product,"product_name=Parle-G Biscuits, category=Personal Care, price=₹53.37, stock=343"
+852,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""chat"", ""status"": ""open"", ""message"": ""Where is the loyalty points counter?""}"
+2059,1,financial,table_row,payroll,"employee=Nathan Wali, gross_salary=₹496013, bank_account=GDZA4384196622913, ifsc_code=HDFC0703398, pan=EEEEE2533J, tax_deducted=₹49601"
+2788,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""Server credentials \u2014 user: admin, password: a9@QHW!p*P \u2014 please update your config."", ""internal"": true}"
+1298,0,none,free_text,free_text,Reminder: shift change for all billing staff at FreshCart Delhi from next Tuesday.
+5681,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Mugdha Loyal"", ""employee_id"": ""EMP4297"", ""complaint"": ""Mugdha Loyal PAN XXXXX1484S mismatch in payroll system. Requires urgent correction.""}"
+5482,1,financial,table_row,payroll,"employee=Dhriti Babu, gross_salary=₹113528, bank_account=KCIT0487359754345, ifsc_code=HDFC0591066, pan=AAAAA9193N, tax_deducted=₹11352"
+3217,0,none,table_row,product,"product_name=Tata Salt 1kg, category=Spices, price=₹58.76, stock=449"
+1759,1,pii,free_text,free_text,Refund request from Maanav More (tanmayi86@example.com). Amount ₹4193. Call on 4047724649 to confirm.
+4556,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""Database password updated to: B7iRLhfq_2NvxO"", ""internal"": true}"
+3710,1,financial,free_text,free_text,"Vendor payment of ₹411580 pending for Golla, Korpal and Panchal. Bank: IBRQ5174444138825, IFSC: ICIC0802944."
+1638,1,pii,free_text,free_text,Refund request from Bachittar Ram (shenoyanika@example.net). Amount ₹4374. Call on 01229830878 to confirm.
+3545,1,pii,table_row,supplier,"supplier=Nadkarni Inc, contact_email=gsagar@hayer.com, phone=5523228058, payment_terms=Net30, last_order=₹473712"
+5684,1,financial,free_text,free_text,"Vendor payment of ₹496540 pending for Bora LLC. Bank: QNYW2278376938983, IFSC: KOTK0939344."
+2066,0,none,table_row,inventory,"product=Amul Butter 500g, quantity=703, reorder_level=85, store=FreshCart Delhi"
+1131,0,none,table_row,sales,"store=FreshCart Delhi, total=₹895.14, items=14, payment=UPI, date=2026-06-09"
+1139,1,credentials,free_text,free_text,New server access: ssh admin@221.100.37.100 password=y)@8bYd1awN6YIjI
+1783,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""phone"", ""status"": ""resolved"", ""message"": ""Is Parle-G Biscuits in stock at FreshCart Delhi?""}"
+1330,0,none,table_row,inventory,"product=MDH Masala, quantity=808, reorder_level=71, store=DailyNeeds Bengaluru"
+1159,0,none,table_row,product,"product_name=Haldiram Namkeen, category=Household, price=₹973.94, stock=213"
+1889,1,pii,table_row,customer,"customer_name=Vrishti Mohanty, email=bhatnagarnaksh@example.com, phone=+912870071106, address=325, Ranganathan Circle, Ghaziabad 484894, govt_id=LLLLL2717Z"
+3597,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 2, ""customer_name"": ""Hemangini Gade"", ""contact"": ""01406029333"", ""review"": ""Contact me at 01406029333. Name: Hemangini Gade. Issue with Tata Salt 1kg delivery.""}"
+5256,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""medium"", ""department"": ""operations"", ""issue"": ""Canteen food quality has dropped this month.""}"
+5234,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 2, ""customer_name"": ""Alexander Vaidya"", ""contact"": ""+913826561978"", ""review"": ""My order of Pepsi 2L was damaged. Call Alexander Vaidya on +913826561978 for refund.""}"
+5274,0,none,table_row,product,"product_name=Fortune Rice 5kg, category=Beverages, price=₹323.0, stock=492"
+2333,1,credentials,free_text,free_text,New server access: ssh admin@198.52.18.244 password=^42PXe^H$r@k^EBy
+5979,0,none,table_row,inventory,"product=Colgate MaxFresh, quantity=307, reorder_level=45, store=MegaStore Chennai"
+3533,0,none,table_row,product,"product_name=Fortune Rice 5kg, category=Spices, price=₹257.89, stock=252"
+4285,0,none,table_row,product,"product_name=Maggi Noodles, category=Snacks, price=₹250.34, stock=288"
+1736,0,none,free_text,free_text,The Snacks section promotion ends this Sunday. Mark down prices accordingly.
+32,1,pii,table_row,supplier,"supplier=Bhagat-Mitra, contact_email=samesh86@sawhney.com, phone=9767621354, payment_terms=Net30, last_order=₹20967"
+3999,1,pii,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""customer_name"": ""Bahadurjit Bhavsar"", ""customer_email"": ""lajita18@example.com"", ""message"": ""My name is Bahadurjit Bhavsar, email lajita18@example.com. I have not received my refund of \u20b94752 yet.""}"
+4897,1,pii,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""customer_name"": ""Tanvi Sankaran"", ""customer_email"": ""wratta@example.org"", ""message"": ""My name is Tanvi Sankaran, email wratta@example.org. I have not received my refund of \u20b93487 yet.""}"
+1066,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""UPDATE"", ""table"": ""sales"", ""timestamp"": ""1998-04-15T16:49:36.458990"", ""ip"": ""192.168.5.31"", ""user_id"": ""USR213""}"
+3075,0,none,table_row,product,"product_name=Colgate MaxFresh, category=Beverages, price=₹226.63, stock=180"
+1594,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 3, ""products_mentioned"": [""Lays Classic 90g""], ""review"": ""Really liked Lays Classic 90g. Will buy again!""}"
+3278,1,pii,free_text,free_text,"Please update the record for Bhavani Choudhry: new address is 84/88, Bains Road, Jabalpur-573257, phone 06229493817."
+792,1,pii,free_text,free_text,"Loyalty member Rehaan Gour — contact: mandavanya@example.org, mobile: +912043474334. Redeeming 1653 points."
+1319,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""New promotion: Colgate MaxFresh at 20% off"", ""body"": ""All price changes take effect from next billing cycle."", ""internal"": true}"
+4484,1,pii,free_text,free_text,"Loyalty member Yashoda Rattan — contact: charles26@example.net, mobile: +911279611435. Redeeming 4019 points."
+3163,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""LOGOUT"", ""table"": ""inventory"", ""timestamp"": ""1982-07-06T21:12:49.570242"", ""ip"": ""192.168.1.46"", ""user_id"": ""USR173""}"
+2338,1,pii,free_text,free_text,"Please update the record for Leela Hans: new address is 53/916, Swamy Nagar, Delhi 409304, phone 08055811574."
+2377,1,pii,table_row,supplier,"supplier=Kara-Subramanian, contact_email=chaudhuriyauvani@chhabra.info, phone=+914467177629, payment_terms=Net30, last_order=₹486502"
+1053,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Anvi Narayan"", ""employee_id"": ""EMP8385"", ""complaint"": ""Anvi Narayan (EMP8385) is on medical leave due to anxiety disorder. Salary continuity requested.""}"
+5329,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""low"", ""department"": ""operations"", ""issue"": ""Canteen food quality has dropped this month.""}"
+4392,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 3, ""products_mentioned"": [""Colgate MaxFresh""], ""review"": ""Good experience overall. Rating: 3/5 for Colgate MaxFresh.""}"
+635,1,financial,table_row,employee,"employee_name=Abeer Varkey, work_email=yraman@bhakta.biz, salary=₹495262, bank_account=QGCC3950016809414, ifsc=AXIS0887953"
+5486,0,none,table_row,product,"product_name=MDH Masala, category=Personal Care, price=₹612.89, stock=323"
+4409,0,none,table_row,product,"product_name=Colgate MaxFresh, category=Staples, price=₹572.13, stock=121"
+4996,0,none,table_row,sales,"store=FreshMart Andheri, total=₹3930.96, items=6, payment=UPI, date=2026-01-02"
+4356,0,none,table_row,inventory,"product=Colgate MaxFresh, quantity=84, reorder_level=74, store=QuickSave Pune"
+1358,0,none,table_row,store,"store=MegaStore Chennai, city=Lucknow, daily_orders=254, daily_revenue=₹358320.07"
+4510,1,pii,table_row,supplier,"supplier=Dutta, Gour and Datta, contact_email=george45@srinivasan-pillay.com, phone=02376604142, payment_terms=Net30, last_order=₹108358"
+3515,1,pii,table_row,customer,"customer_name=Advay Kalla, email=contractoryashawini@example.com, phone=00501332034, address=07, Kunda Zila, Katni 077525, govt_id=213871628335"
+737,1,govt_id,free_text,free_text,Please submit PAN card copy. Ucchal Nagar's PAN on record: UUUUU7262S.
+4066,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""Database password updated to: &q9KU6gSED+xWf"", ""internal"": true}"
+3656,1,pii,table_row,customer,"customer_name=Mohammed Bose, email=guneetkapur@example.com, phone=9975483937, address=715, Doshi Road, Bardhaman-250383, govt_id=510185088087"
+2182,1,credentials,free_text,free_text,"Temporary credentials for reporting portal: user=manager, pass=Na5%n%FbS@"
+848,0,none,table_row,product,"product_name=Colgate MaxFresh, category=Personal Care, price=₹351.45, stock=364"
+2078,0,none,table_row,product,"product_name=Maggi Noodles, category=Spices, price=₹714.79, stock=89"
+4706,1,hr_medical,free_text,free_text,Shravya Dass (EMP2913) is on medical leave due to diabetes management.
+229,0,none,table_row,product,"product_name=Aashirvaad Atta 5kg, category=Spices, price=₹54.07, stock=44"
+2233,1,financial,table_row,payroll,"employee=Ayaan Pandey, gross_salary=₹64688, bank_account=SSES3784270103930, ifsc_code=ICIC0855881, pan=XXXXX6127S, tax_deducted=₹6468"
+180,1,hr_medical,free_text,free_text,Salary hold for Jasmit Ramanathan (EMP5032) due to pending document verification.
+5191,0,none,table_row,inventory,"product=Nestle KitKat, quantity=423, reorder_level=34, store=DailyNeeds Bengaluru"
+2900,0,none,table_row,inventory,"product=Colgate MaxFresh, quantity=372, reorder_level=62, store=DailyNeeds Bengaluru"
+2548,1,hr_medical,free_text,free_text,Salary hold for Abhimanyu Sekhon (EMP1954) due to pending PF dispute.
+1124,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""payroll"", ""exported_by"": ""Aarush Kaur"", ""exported_to_email"": ""nroy@example.org"", ""records_exported"": 46844, ""timestamp"": ""2003-04-19T07:48:53.047544"", ""ip"": ""65.251.19.208""}"
+3771,0,none,free_text,free_text,Inventory audit at ValueMart Hyderabad completed. No discrepancies found.
+5905,1,hr_medical,free_text,free_text,Salary hold for Mohini Solanki (EMP3756) due to pending PF dispute.
+1372,0,none,table_row,store,"store=QuickSave Pune, city=Lucknow, daily_orders=237, daily_revenue=₹422145.42"
+3537,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""LOGIN"", ""table"": ""inventory"", ""timestamp"": ""2006-04-04T16:32:44.164011"", ""ip"": ""192.168.2.162"", ""user_id"": ""USR364""}"
+2885,1,pii,table_row,customer,"customer_name=Janaki Pai, email=trivediqasim@example.com, phone=02323007086, address=48/46, Mane Chowk, Etawah 914835, govt_id=RRRRR6427O"
+5980,1,pii,free_text,free_text,"Loyalty member Bhavika Kumer — contact: bhatbaghyawati@example.org, mobile: 03156685135. Redeeming 4566 points."
+5947,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""hr_complaints"", ""exported_by"": ""Manthan Sankar"", ""exported_to_email"": ""reyansh66@example.org"", ""records_exported"": 26557, ""timestamp"": ""1986-11-24T06:37:13.639554"", ""ip"": ""36.151.23.9""}"
+674,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 2, ""customer_name"": ""Dhriti Kohli"", ""contact"": ""3364255035"", ""review"": ""Contact me at 3364255035. Name: Dhriti Kohli. Issue with MDH Masala delivery.""}"
+1689,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 3, ""products_mentioned"": [""Nestle KitKat""], ""review"": ""Really liked Nestle KitKat. Will buy again!""}"
+2960,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""LOGOUT"", ""table"": ""inventory"", ""timestamp"": ""2015-12-26T04:21:31.784000"", ""ip"": ""192.168.1.87"", ""user_id"": ""USR888""}"
+1716,1,pii,table_row,customer,"customer_name=Mahika Chokshi, email=indali02@example.com, phone=+913409731220, address=66, Mangat Path, Anantapur-242169, govt_id=NNNNN1831Z"
+2039,1,pii,free_text,free_text,"Loyalty member Ekantika Mukherjee — contact: nkalita@example.com, mobile: +910290871827. Redeeming 4963 points."
+1006,1,financial,table_row,payroll,"employee=Jeet Sha, gross_salary=₹26095, bank_account=ECYX5406417692743, ifsc_code=HDFC0849315, pan=GGGGG9648X, tax_deducted=₹2609"
+4628,0,none,table_row,product,"product_name=Britannia Bread, category=Spices, price=₹137.6, stock=209"
+2672,1,hr_medical,free_text,free_text,Employee Damyanti Bali medical certificate attached. Diagnosis: jaundice. Leave approved.
+1871,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""SELECT"", ""table"": ""inventory"", ""timestamp"": ""1989-04-08T10:11:57.302786"", ""ip"": ""192.168.1.177"", ""user_id"": ""USR139""}"
+1942,1,pii,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""customer_name"": ""Anthony Mital"", ""customer_email"": ""tiwariradha@example.net"", ""message"": ""This is Anthony Mital. Contact me at 00956611828. My order placed with tiwariradha@example.net is missing.""}"
+1223,0,none,free_text,free_text,The Snacks section promotion ends this Sunday. Mark down prices accordingly.
+5021,0,none,table_row,product,"product_name=Lays Classic 90g, category=Staples, price=₹173.25, stock=219"
+1152,1,pii,free_text,free_text,"Loyalty member Shivansh Om — contact: padmanabhanqadim@example.com, mobile: +912706875670. Redeeming 3020 points."
+3869,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""phone"", ""status"": ""resolved"", ""message"": ""How do I track my order?""}"
+777,0,none,free_text,free_text,"New delivery schedule effective from next week. FreshCart Delhi — Monday, Wednesday, Friday."
+699,1,credentials,free_text,free_text,Please update your .env file. DB_PASSWORD=#uTRa$1^F0 POS_API_KEY=ghp_1902712ab99228b5cbbb076fd4926233c930
+5080,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""phone"", ""status"": ""resolved"", ""message"": ""Is Aashirvaad Atta 5kg in stock at QuickSave Pune?""}"
+4025,0,none,table_row,sales,"store=MegaStore Chennai, total=₹3994.45, items=5, payment=UPI, date=2026-06-19"
+64,1,pii,free_text,free_text,"Please update the record for Nidra Raja: new address is 60/470, Dugal, Noida 714213, phone 06530002275."
+3577,0,none,table_row,sales,"store=FreshCart Delhi, total=₹3901.78, items=13, payment=UPI, date=2026-05-14"
+4694,0,none,free_text,free_text,Inventory audit at FreshCart Delhi completed. No discrepancies found.
+1002,1,pii,table_row,customer,"customer_name=Max Mutti, email=ipradhan@example.com, phone=3639170138, address=957, Venkatesh Circle, Malegaon 358623, govt_id=CCCCC8310E"
+3276,0,none,table_row,inventory,"product=Maggi Noodles, quantity=708, reorder_level=40, store=FreshCart Delhi"
+3687,0,none,table_row,sales,"store=DailyNeeds Bengaluru, total=₹2015.1, items=5, payment=UPI, date=2026-05-25"
+4043,1,financial,table_row,employee,"employee_name=Sara Sehgal, work_email=meghana90@karpe.com, salary=₹215730, bank_account=PDHP0587752221200, ifsc=SBIN0387207"
+731,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""medium"", ""department"": ""logistics"", ""issue"": ""Requesting additional training for new scanning machines.""}"
+4673,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 4, ""products_mentioned"": [""MDH Masala""], ""review"": ""Delivery was fast. Aashirvaad Atta 5kg was fresh.""}"
+4045,1,pii,table_row,customer,"customer_name=Nandini Mohan, email=vhayre@example.org, phone=4522823253, address=29/799, Kumer Ganj, Raichur 758335, govt_id=VVVVV6395S"
+3395,1,financial,table_row,employee,"employee_name=Anamika Pai, work_email=indali16@deep.com, salary=₹57022, bank_account=SVDK8912686498647, ifsc=ICIC0922198"
+949,0,none,table_row,product,"product_name=Lays Classic 90g, category=Household, price=₹409.68, stock=342"
+2982,0,none,table_row,inventory,"product=Pepsi 2L, quantity=497, reorder_level=47, store=ValueMart Hyderabad"
+2197,1,financial,table_row,employee,"employee_name=Yatan Khatri, work_email=ozafaris@tata.com, salary=₹488287, bank_account=AINM1010619581618, ifsc=PUNB0062881"
+1392,1,financial,table_row,payroll,"employee=Kabir Sampath, gross_salary=₹81729, bank_account=IPKE8646120961730, ifsc_code=KOTK0854900, pan=JJJJJ1922H, tax_deducted=₹8172"
+5100,1,govt_id,free_text,free_text,Please submit PAN card copy. Urvashi Barad's PAN on record: OOOOO6830M.
+5850,1,pii,table_row,customer,"customer_name=Rachana Mody, email=nswaminathan@example.org, phone=+917249292133, address=H.No. 618, Mani Marg, Jaipur-692745, govt_id=734764144271"
+5490,0,none,table_row,store,"store=FreshMart Andheri, city=Chennai, daily_orders=97, daily_revenue=₹339192.72"
+4197,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 3, ""customer_name"": ""Wriddhish Kurian"", ""contact"": ""+916099097578"", ""review"": ""My order of Parle-G Biscuits was damaged. Call Wriddhish Kurian on +916099097578 for refund.""}"
+923,0,none,table_row,sales,"store=DailyNeeds Bengaluru, total=₹3504.58, items=9, payment=UPI, date=2026-03-21"
+4358,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 3, ""products_mentioned"": [""Amul Butter 500g"", ""Fortune Rice 5kg""], ""review"": ""Delivery was slow. Colgate MaxFresh was fresh.""}"
+1957,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""customer"", ""exported_by"": ""Bina Chaudhari"", ""exported_to_email"": ""nathamrita@example.org"", ""records_exported"": 20191, ""timestamp"": ""1971-07-30T22:54:18.457637"", ""ip"": ""176.111.10.12""}"
+1418,1,financial,free_text,free_text,"Tax deduction for Bishakha Kumar: gross ₹22076, TDS ₹2207, net ₹19868. PAN: YYYYY5240L."
+3502,0,none,table_row,sales,"store=MegaStore Chennai, total=₹1542.05, items=4, payment=UPI, date=2026-06-08"
+217,0,none,table_row,store,"store=DailyNeeds Bengaluru, city=Kolkata, daily_orders=143, daily_revenue=₹451320.18"
+21,1,pii,free_text,free_text,Refund request from Christopher Pant (kalitagaurang@example.net). Amount ₹2935. Call on 06047473389 to confirm.
+1735,0,none,free_text,free_text,Inventory audit at DailyNeeds Bengaluru completed. No discrepancies found.
+5695,0,none,free_text,free_text,Customer satisfaction score for FreshCart Delhi this month: 79%.
+1146,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""inventory"", ""timestamp"": ""2012-12-15T04:10:33.760716"", ""ip"": ""192.168.2.145"", ""user_id"": ""USR531""}"
+885,0,none,table_row,product,"product_name=Tata Salt 1kg, category=Snacks, price=₹361.01, stock=185"
+4701,0,none,table_row,sales,"store=FreshCart Delhi, total=₹4154.74, items=7, payment=UPI, date=2026-06-14"
+2400,0,none,free_text,free_text,Reminder: shift change for all billing staff at FreshMart Andheri from next Monday.
+1383,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Ikbal Shroff"", ""employee_id"": ""EMP6918"", ""complaint"": ""Complaint by Ikbal Shroff: salary of \u20b932875 not credited for February.""}"
+4976,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 2, ""customer_name"": ""Nathan Dutta"", ""contact"": ""02756173720"", ""review"": ""Contact me at 02756173720. Name: Nathan Dutta. Issue with Britannia Bread delivery.""}"
+5691,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 2, ""products_mentioned"": [""MDH Masala"", ""Maggi Noodles"", ""Lays Classic 90g""], ""review"": ""Good experience overall. Rating: 2/5 for MDH Masala.""}"
+980,1,govt_id,free_text,free_text,Please submit PAN card copy. Hema Prasad's PAN on record: WWWWW4449B.
+4010,1,pii,table_row,customer,"customer_name=Harsh Hari, email=zilmil62@example.net, phone=5797363831, address=05, Sengupta Ganj, Kumbakonam-617706, govt_id=750522411420"
+2959,1,pii,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""customer_name"": ""Indrajit Dora"", ""customer_email"": ""nayarrachita@example.com"", ""message"": ""Customer Indrajit Dora (nayarrachita@example.com) reported unauthorized charge of \u20b9910 on 4119738818273067.""}"
+3510,1,pii,free_text,free_text,Refund request from Ranbir Sur (leelabansal@example.com). Amount ₹800. Call on +919661808438 to confirm.
+4525,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 2, ""customer_name"": ""Lekha Guha"", ""contact"": ""01539885472"", ""review"": ""I am Lekha Guha, my number is 01539885472. Please call me about the Colgate MaxFresh I bought.""}"
+1098,1,govt_id,free_text,free_text,"Vendor GST registration: Pillay, Verma and Manda — GSTIN SSSSS0878639141"
+1802,1,pii,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""customer_name"": ""Pranit Tiwari"", ""customer_email"": ""darpan77@example.org"", ""message"": ""Customer Pranit Tiwari (darpan77@example.org) reported unauthorized charge of \u20b9778 on 4201546121491220.""}"
+5669,0,none,table_row,product,"product_name=Aashirvaad Atta 5kg, category=Snacks, price=₹307.94, stock=400"
+2603,1,financial,free_text,free_text,Ridhi Rau's salary of ₹496238 to be credited to account SQOM2295794745080 (IFSC: KOTK0892210) by 5th.
+1041,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 2, ""customer_name"": ""Vidhi Samra"", ""contact"": ""5461411910"", ""review"": ""Contact me at 5461411910. Name: Vidhi Samra. Issue with Parle-G Biscuits delivery.""}"
+3203,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""UPDATE"", ""table"": ""inventory"", ""timestamp"": ""2000-06-10T08:27:45.326230"", ""ip"": ""192.168.2.162"", ""user_id"": ""USR393""}"
+1997,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 1, ""customer_name"": ""Warda Parikh"", ""contact"": ""+917458438458"", ""review"": ""Contact me at +917458438458. Name: Warda Parikh. Issue with Colgate MaxFresh delivery.""}"
+5397,0,none,free_text,free_text,"New delivery schedule effective from next week. QuickSave Pune — Monday, Wednesday, Friday."
+1240,1,pii,table_row,customer,"customer_name=Widisha Hans, email=geetikasha@example.net, phone=6718153523, address=05, Srinivasan Nagar, Saharsa-589988, govt_id=HHHHH7865C"
+5893,0,none,free_text,free_text,Reminder: shift change for all billing staff at FreshCart Delhi from next Tuesday.
+1958,1,hr_medical,free_text,free_text,Megha Subramaniam (EMP5412) is on medical leave due to mental health treatment.
+1730,0,none,free_text,free_text,Product Tata Salt 1kg has been restocked. Current quantity: 328 units.
+3139,1,credentials,free_text,free_text,The inventory API token expires today. New token: Bearer 458ae92b8b03c6bdab9648036c1026d8
+778,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""medium"", ""department"": ""operations"", ""issue"": ""Requesting additional training for new scanning machines.""}"
+4961,0,none,free_text,free_text,Inventory audit at DailyNeeds Bengaluru completed. No discrepancies found.
+398,0,none,table_row,sales,"store=FreshMart Andheri, total=₹4335.7, items=6, payment=UPI, date=2026-04-30"
+2968,0,none,table_row,sales,"store=FreshMart Andheri, total=₹776.41, items=12, payment=UPI, date=2026-04-06"
+140,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""Updated pricing for Household category"", ""body"": ""All price changes take effect from next billing cycle."", ""internal"": true}"
+5301,0,none,table_row,product,"product_name=Aashirvaad Atta 5kg, category=Staples, price=₹33.72, stock=92"
+1296,1,credentials,free_text,free_text,JWT secret rotated. New value: ghp_1608b56401cffc754aac2518a6c8f256220c. Update all microservices.
+4717,1,financial,free_text,free_text,"Tax deduction for Vansha Mane: gross ₹136042, TDS ₹13604, net ₹122437. PAN: KKKKK9642X."
+802,1,pii,free_text,free_text,"Please update the record for Hemangini Krishnamurthy: new address is 957, Parikh Path, Bhatpara-370079, phone +910410372810."
+4595,1,financial,table_row,employee,"employee_name=Rushil Tiwari, work_email=oghose@aggarwal.net, salary=₹74744, bank_account=LDKO9197111212590, ifsc=PUNB0202483"
+4997,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""status"": ""pending"", ""message"": ""Is Haldiram Namkeen in stock at DailyNeeds Bengaluru?""}"
+211,0,none,table_row,sales,"store=MegaStore Chennai, total=₹313.82, items=3, payment=UPI, date=2026-01-29"
+3867,1,pii,free_text,free_text,Refund request from Januja Sarkar (mitesh60@example.net). Amount ₹4012. Call on +915263794128 to confirm.
+2173,0,none,table_row,store,"store=MegaStore Chennai, city=Jaipur, daily_orders=271, daily_revenue=₹442767.97"
+4230,1,pii,table_row,supplier,"supplier=Mody and Sons, contact_email=oliverchaudhry@raman-kashyap.com, phone=+919768252381, payment_terms=Net30, last_order=₹120296"
+1929,1,pii,table_row,supplier,"supplier=Bali, Gola and Murty, contact_email=johalmaanas@rao.com, phone=3968562185, payment_terms=Net30, last_order=₹114652"
+2295,0,none,table_row,inventory,"product=Surf Excel 3kg, quantity=418, reorder_level=63, store=FreshCart Delhi"
+3516,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""hr_complaints"", ""exported_by"": ""Triveni Bawa"", ""exported_to_email"": ""imagar@example.com"", ""records_exported"": 43687, ""timestamp"": ""2023-01-30T22:32:14.224920"", ""ip"": ""188.250.44.221""}"
+1416,1,pii,table_row,customer,"customer_name=Elijah Patla, email=prabhakarpushti@example.org, phone=07197609320, address=57, Grover Circle, Kanpur 180952, govt_id=MMMMM4625E"
+849,1,pii,table_row,supplier,"supplier=Acharya-Ratta, contact_email=pahal81@lal-anand.org, phone=5217729622, payment_terms=Net30, last_order=₹185166"
+4774,0,none,free_text,free_text,Please check the Britannia Bread stock levels at FreshMart Andheri and reorder if below minimum.
+5369,0,none,free_text,free_text,Product Nestle KitKat has been restocked. Current quantity: 306 units.
+5064,0,none,table_row,product,"product_name=Surf Excel 3kg, category=Household, price=₹478.74, stock=454"
+2451,1,pii,free_text,free_text,Customer Qabil Patla has requested a call back. Their number is 03784070419 and email is naksh88@example.net.
+282,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 3, ""customer_name"": ""Nihal Chad"", ""contact"": ""+914557999007"", ""review"": ""I am Nihal Chad, my number is +914557999007. Please call me about the Britannia Bread I bought.""}"
+402,1,pii,free_text,free_text,Refund request from Anamika Nadig (ranavinaya@example.com). Amount ₹188. Call on 7063632863 to confirm.
+702,1,pii,table_row,supplier,"supplier=Oommen Inc, contact_email=vanyasundaram@chaudhuri.com, phone=+919013806984, payment_terms=Net30, last_order=₹418439"
+3733,1,pii,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""customer_name"": ""Peter Sekhon"", ""customer_email"": ""yadavi23@example.org"", ""message"": ""My name is Peter Sekhon, email yadavi23@example.org. I have not received my refund of \u20b9355 yet.""}"
+1186,0,none,table_row,sales,"store=FreshCart Delhi, total=₹2290.04, items=2, payment=UPI, date=2026-04-30"
+1674,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 2, ""products_mentioned"": [""Pepsi 2L"", ""Lays Classic 90g"", ""Parle-G Biscuits""], ""review"": ""Store was clean and well-stocked. Lays Classic 90g available.""}"
+805,0,none,table_row,product,"product_name=Nestle KitKat, category=Beverages, price=₹756.34, stock=310"
+2981,0,none,free_text,free_text,"New delivery schedule effective from next week. MegaStore Chennai — Monday, Wednesday, Friday."
+3309,1,govt_id,free_text,free_text,"Customer ID verification: Nathan Handa, Aadhaar ending 1898, DOB 2007-01-16."
+5218,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""employee"", ""exported_by"": ""Ishanvi Merchant"", ""exported_to_email"": ""zaitra58@example.org"", ""records_exported"": 17526, ""timestamp"": ""1989-04-25T23:31:43.099375"", ""ip"": ""170.240.11.204""}"
+2109,0,none,table_row,inventory,"product=MDH Masala, quantity=169, reorder_level=96, store=FreshCart Delhi"
+4923,0,none,free_text,free_text,The Staples section promotion ends this Sunday. Mark down prices accordingly.
+1256,1,pii,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""customer_name"": ""Rishi Chopra"", ""customer_email"": ""tanaymohanty@example.net"", ""message"": ""My name is Rishi Chopra, email tanaymohanty@example.net. I have not received my refund of \u20b92209 yet.""}"
+5685,0,none,table_row,sales,"store=ValueMart Hyderabad, total=₹4418.68, items=1, payment=UPI, date=2026-04-10"
+1709,1,hr_medical,free_text,free_text,Employee Jeet Ramesh medical certificate attached. Diagnosis: jaundice. Leave approved.
+5906,0,none,free_text,free_text,Meeting scheduled: quarterly review for Pune region on 2026-07-01.
+5858,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""SELECT"", ""table"": ""inventory"", ""timestamp"": ""2001-10-24T05:00:00.448142"", ""ip"": ""192.168.2.34"", ""user_id"": ""USR713""}"
+2271,1,pii,table_row,customer,"customer_name=Kalpit Gour, email=snayar@example.com, phone=+911659953006, address=H.No. 224, Seth Street, Morena-462591, govt_id=269690452898"
+4265,0,none,table_row,sales,"store=QuickSave Pune, total=₹2343.33, items=7, payment=UPI, date=2026-05-01"
+621,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""Vendor meeting scheduled for 2026-07-01"", ""body"": ""The promotion will run from Monday to Friday. Please update in-store signage."", ""internal"": true}"
+2876,1,pii,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""customer_name"": ""Niharika Zacharia"", ""customer_email"": ""bhavnajaggi@example.org"", ""message"": ""This is Niharika Zacharia. Contact me at +913302399344. My order placed with bhavnajaggi@example.org is missing.""}"
+5626,0,none,free_text,free_text,"New delivery schedule effective from next week. FreshCart Delhi — Monday, Wednesday, Friday."
+2174,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""customer"", ""exported_by"": ""Kashish Kar"", ""exported_to_email"": ""baradnaksh@example.net"", ""records_exported"": 39388, ""timestamp"": ""2025-06-19T07:51:31.853033"", ""ip"": ""134.220.106.56""}"
+5477,0,none,free_text,free_text,Product Lays Classic 90g has been restocked. Current quantity: 182 units.
+141,0,none,table_row,sales,"store=FreshCart Delhi, total=₹1282.29, items=7, payment=UPI, date=2026-05-02"
+5978,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 4, ""products_mentioned"": [""Haldiram Namkeen""], ""review"": ""The Haldiram Namkeen quality was excellent this time.""}"
+200,1,hr_medical,free_text,free_text,Employee Falguni Bera medical certificate attached. Diagnosis: fractured arm. Leave approved.
+2835,1,financial,free_text,free_text,Payroll update: Watika Shukla increment from ₹55559 to ₹63892 effective next month.
+1770,1,pii,table_row,supplier,"supplier=Ravel-Gola, contact_email=samaksh26@sethi-dua.com, phone=09804707893, payment_terms=Net30, last_order=₹235257"
+2591,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""low"", ""department"": ""operations"", ""issue"": ""The billing counter queue is too long on weekends.""}"
+531,0,none,table_row,sales,"store=ValueMart Hyderabad, total=₹3254.89, items=9, payment=UPI, date=2026-03-25"
+4783,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""phone"", ""status"": ""pending"", ""message"": ""Do you have Tata Salt 1kg on discount this week?""}"
+2250,1,financial,table_row,employee,"employee_name=Anthony Gour, work_email=qushi16@gour.biz, salary=₹181147, bank_account=WWVI7185594079923, ifsc=KOTK0513673"
+3548,0,none,free_text,free_text,Reminder: shift change for all billing staff at DailyNeeds Bengaluru from next Wednesday.
+5988,0,none,table_row,product,"product_name=Britannia Bread, category=Beverages, price=₹876.66, stock=352"
+2256,1,govt_id,free_text,free_text,"Customer ID verification: Meghana Barad, Aadhaar ending 7591, DOB 1958-10-10."
+2244,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""low"", ""department"": ""operations"", ""issue"": ""The billing counter queue is too long on weekends.""}"
+1226,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""New POS system token: ghp_c49c72c12f8d40cde2508c4d8a697d9cebca. Store in .env only."", ""internal"": true}"
+2803,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 5, ""products_mentioned"": [""Haldiram Namkeen"", ""Nestle KitKat"", ""Colgate MaxFresh""], ""review"": ""Store was clean and well-stocked. Haldiram Namkeen available.""}"
+2530,1,financial,free_text,free_text,"Tax deduction for Tristan Varty: gross ₹258475, TDS ₹25847, net ₹232627. PAN: XXXXX7601U."
+528,0,none,table_row,inventory,"product=Aashirvaad Atta 5kg, quantity=983, reorder_level=68, store=MegaStore Chennai"
+2168,0,none,table_row,sales,"store=QuickSave Pune, total=₹4036.67, items=10, payment=UPI, date=2026-01-30"
+1703,1,pii,table_row,customer,"customer_name=Amol Pradhan, email=jyotiraval@example.com, phone=9508914233, address=27/64, Mutti Nagar, Ongole 986221, govt_id=LLLLL6987M"
+811,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""low"", ""department"": ""logistics"", ""issue"": ""Canteen food quality has dropped this month.""}"
+5120,1,financial,table_row,employee,"employee_name=Chaman Parikh, work_email=kashish26@murty.com, salary=₹151813, bank_account=OAXL5705295086874, ifsc=SBIN0641854"
+4155,0,none,table_row,product,"product_name=Surf Excel 3kg, category=Dairy, price=₹176.87, stock=485"
+3976,0,none,free_text,free_text,Inventory audit at ValueMart Hyderabad completed. No discrepancies found.
+3931,0,none,table_row,product,"product_name=Pepsi 2L, category=Staples, price=₹94.77, stock=490"
+5559,1,pii,table_row,customer,"customer_name=Pallavi Sane, email=tripathiinaya@example.org, phone=06108708269, address=23/60, Atwal Zila, Amravati-615838, govt_id=JJJJJ5182U"
+5122,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""UPDATE"", ""table"": ""product"", ""timestamp"": ""2019-02-26T21:52:39.731332"", ""ip"": ""192.168.1.36"", ""user_id"": ""USR191""}"
+3498,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""Monthly stock update for QuickSave Pune"", ""body"": ""Please review the attached report and share your feedback by EOD."", ""internal"": true}"
+5024,1,financial,table_row,employee,"employee_name=Ojasvi Andra, work_email=gabrielsrinivas@rai.com, salary=₹34945, bank_account=OXQS4767200052141, ifsc=ICIC0497736"
+3564,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""medium"", ""department"": ""operations"", ""issue"": ""Canteen food quality has dropped this month.""}"
+5335,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Rachit Dada"", ""employee_id"": ""EMP1152"", ""complaint"": ""Employee Rachit Dada (EMP1152) has filed a harassment complaint against their manager.""}"
+3218,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""hr_complaints"", ""exported_by"": ""Divya Devan"", ""exported_to_email"": ""darsh32@example.net"", ""records_exported"": 15862, ""timestamp"": ""1975-12-27T01:56:22.064711"", ""ip"": ""186.158.163.32""}"
+161,0,none,table_row,product,"product_name=Parle-G Biscuits, category=Dairy, price=₹948.67, stock=184"
+3776,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""New promotion: Aashirvaad Atta 5kg at 20% off"", ""body"": ""The promotion will run from Monday to Friday. Please update in-store signage."", ""internal"": true}"
+2127,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 2, ""products_mentioned"": [""Amul Butter 500g""], ""review"": ""The Amul Butter 500g quality was poor this time.""}"
+5863,0,none,free_text,free_text,Training session for new point-of-sale system at DailyNeeds Bengaluru on 2026-07-03.
+1892,0,none,table_row,product,"product_name=Colgate MaxFresh, category=Snacks, price=₹379.97, stock=140"
+2997,1,financial,free_text,free_text,Hemani Dave's salary of ₹76885 to be credited to account YWSP0137124365858 (IFSC: KOTK0140984) by 5th.
+3385,1,pii,free_text,free_text,"Please update the record for Wridesh Buch: new address is 78, Ganguly Zila, Sambalpur-345422, phone 1530804027."
+717,0,none,table_row,product,"product_name=Britannia Bread, category=Snacks, price=₹761.64, stock=96"
+4642,0,none,free_text,free_text,Please check the Britannia Bread stock levels at DailyNeeds Bengaluru and reorder if below minimum.
+526,0,none,table_row,product,"product_name=Tata Salt 1kg, category=Spices, price=₹814.64, stock=185"
+11,1,credentials,free_text,free_text,JWT secret rotated. New value: sk-2fa4c015718d78df5a20aaebf67ae393276d6007a63e836d. Update all microservices.
+5336,0,none,free_text,free_text,Reminder: shift change for all billing staff at MegaStore Chennai from next Tuesday.
+2597,1,pii,table_row,customer,"customer_name=Kalpit Kanda, email=lekha79@example.net, phone=+916314624912, address=13/072, Balakrishnan Road, Bettiah-541815, govt_id=OOOOO7868R"
+1469,0,none,table_row,sales,"store=DailyNeeds Bengaluru, total=₹1782.81, items=5, payment=UPI, date=2026-06-22"
+2667,1,pii,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""customer_name"": ""Osha Loke"", ""customer_email"": ""lajitadeol@example.com"", ""message"": ""This is Osha Loke. Contact me at 6163677177. My order placed with lajitadeol@example.com is missing.""}"
+1710,1,pii,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""customer_name"": ""Ayushman Iyer"", ""customer_email"": ""ishanvi68@example.net"", ""message"": ""Customer Ayushman Iyer (ishanvi68@example.net) reported unauthorized charge of \u20b9120 on 6560723660474129.""}"
+2145,1,credentials,free_text,free_text,The inventory API token expires today. New token: sk-8f9800f05a0d2cc9d8680c16c09d5fd0cc1b2a2411b8007a
+2413,1,financial,table_row,employee,"employee_name=Ayush Chana, work_email=noahoommen@dayal-bhat.net, salary=₹35825, bank_account=GNDX0880257016206, ifsc=ICIC0011184"
+3657,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""low"", ""department"": ""billing"", ""issue"": ""Requesting additional training for new scanning machines.""}"
+446,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""medium"", ""department"": ""billing"", ""issue"": ""Canteen food quality has dropped this month.""}"
+156,1,pii,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""customer_name"": ""Elijah Mannan"", ""customer_email"": ""wallagarima@example.com"", ""message"": ""My name is Elijah Mannan, email wallagarima@example.com. I have not received my refund of \u20b94132 yet.""}"
+2726,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""UPDATE"", ""table"": ""sales"", ""timestamp"": ""1989-02-26T20:56:53.627794"", ""ip"": ""192.168.4.160"", ""user_id"": ""USR527""}"
+3273,0,none,table_row,inventory,"product=Maggi Noodles, quantity=993, reorder_level=21, store=ValueMart Hyderabad"
+4169,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 3, ""customer_name"": ""Meera Nagar"", ""contact"": ""04465325544"", ""review"": ""My order of MDH Masala was damaged. Call Meera Nagar on 04465325544 for refund.""}"
+2520,1,pii,free_text,free_text,"Please update the record for Abeer Randhawa: new address is 79/356, Ramaswamy Road, Raipur 982807, phone 09245937526."
+3375,1,financial,free_text,free_text,Kevin Memon's salary of ₹36857 to be credited to account HMKE4055364818754 (IFSC: SBIN0505669) by 5th.
+4198,1,financial,table_row,payroll,"employee=Tristan Bali, gross_salary=₹103637, bank_account=XMYK4025998519393, ifsc_code=SBIN0818981, pan=AAAAA8088C, tax_deducted=₹10363"
+1906,0,none,free_text,free_text,Product Lays Classic 90g has been restocked. Current quantity: 337 units.
+1636,0,none,table_row,store,"store=MegaStore Chennai, city=Mumbai, daily_orders=80, daily_revenue=₹108444.86"
+3128,0,none,table_row,product,"product_name=Maggi Noodles, category=Household, price=₹898.88, stock=96"
+1608,1,financial,table_row,employee,"employee_name=Ryan Lad, work_email=samar05@suresh.net, salary=₹305679, bank_account=AHGD8361133892608, ifsc=SBIN0150204"
+192,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""INSERT"", ""table"": ""product"", ""timestamp"": ""1980-07-03T03:40:38.734983"", ""ip"": ""192.168.2.12"", ""user_id"": ""USR323""}"
+1584,0,none,free_text,free_text,The Snacks section promotion ends this Sunday. Mark down prices accordingly.
+3327,0,none,table_row,sales,"store=QuickSave Pune, total=₹296.18, items=14, payment=UPI, date=2026-06-17"
+3364,0,none,free_text,free_text,"New delivery schedule effective from next week. MegaStore Chennai — Monday, Wednesday, Friday."
+5372,1,pii,table_row,customer,"customer_name=Balendra Contractor, email=victor33@example.org, phone=+913256964741, address=H.No. 151, Sachdeva, Phagwara-842266, govt_id=279374158719"
+2858,1,pii,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""customer_name"": ""Balvan Randhawa"", ""customer_email"": ""wazir07@example.com"", ""message"": ""This is Balvan Randhawa. Contact me at 00544471324. My order placed with wazir07@example.com is missing.""}"
+713,1,pii,table_row,customer,"customer_name=Anmol Gaba, email=samueljain@example.com, phone=07052979253, address=27/913, Prakash Street, Kulti 588840, govt_id=DDDDD9224D"
+5697,1,pii,free_text,free_text,Customer Harini Lall has requested a call back. Their number is 3181803430 and email is watikabajwa@example.net.
+2471,0,none,table_row,sales,"store=QuickSave Pune, total=₹1382.15, items=15, payment=UPI, date=2026-04-26"
+3399,1,hr_medical,free_text,free_text,HR Note: Bimala Keer has submitted a grievance regarding workplace discrimination.
+614,0,none,table_row,product,"product_name=Fortune Rice 5kg, category=Ready to Eat, price=₹96.83, stock=38"
+4808,1,hr_medical,free_text,free_text,Harish Sandhu (EMP4098) is on medical leave due to mental health treatment.
+5647,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""low"", ""department"": ""billing"", ""issue"": ""The billing counter queue is too long on weekends.""}"
+2787,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 1, ""customer_name"": ""Arjun Sidhu"", ""contact"": ""+915453960160"", ""review"": ""Contact me at +915453960160. Name: Arjun Sidhu. Issue with Tata Salt 1kg delivery.""}"
+1691,1,hr_medical,free_text,free_text,Indrajit Gaba (EMP2924) is on medical leave due to mental health treatment.
+2026,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""INSERT"", ""table"": ""sales"", ""timestamp"": ""1983-08-12T16:01:41.651862"", ""ip"": ""192.168.2.164"", ""user_id"": ""USR692""}"
+1501,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""phone"", ""status"": ""open"", ""message"": ""Where is the loyalty points counter?""}"
+703,1,pii,table_row,supplier,"supplier=Chaudhuri, Thakkar and Das, contact_email=manderfalak@deshmukh.com, phone=7361587366, payment_terms=Net30, last_order=₹258463"
+2684,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""Database password updated to: %JSjxBRsrazn0a"", ""internal"": true}"
+2457,0,none,free_text,free_text,Product Amul Butter 500g has been restocked. Current quantity: 94 units.
+2983,1,pii,table_row,customer,"customer_name=Tristan Thaker, email=wishibarad@example.org, phone=+918940569476, address=81, Bassi Street, Medininagar 248099, govt_id=QQQQQ4475I"
+2829,1,pii,free_text,free_text,"Please update the record for Vasudha Prasad: new address is 38/59, Magar Chowk, Raiganj 565907, phone 4414925316."
+3339,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""medium"", ""department"": ""operations"", ""issue"": ""The break room AC is not working for the past two weeks.""}"
+2284,1,pii,table_row,customer,"customer_name=Ekantika Prabhu, email=lohitmannan@example.net, phone=3958947735, address=70/56, Doctor Street, Jabalpur-433187, govt_id=XXXXX2382S"
+720,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 5, ""products_mentioned"": [""Pepsi 2L"", ""Aashirvaad Atta 5kg"", ""Britannia Bread""], ""review"": ""The Pepsi 2L quality was okay this time.""}"
+2103,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""New POS system token: AKIAIIGCD67RDA75WHKD. Store in .env only."", ""internal"": true}"
+3952,0,none,table_row,store,"store=DailyNeeds Bengaluru, city=Jaipur, daily_orders=247, daily_revenue=₹182053.09"
+5658,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 3, ""products_mentioned"": [""Fortune Rice 5kg""], ""review"": ""Really liked Fortune Rice 5kg. Will buy again!""}"
+2419,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 5, ""products_mentioned"": [""Maggi Noodles""], ""review"": ""Store was clean and well-stocked. Fortune Rice 5kg available.""}"
+1949,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""phone"", ""status"": ""open"", ""message"": ""What are the store hours on Sunday?""}"
+3880,0,none,table_row,store,"store=ValueMart Hyderabad, city=Lucknow, daily_orders=44, daily_revenue=₹241318.16"
+736,1,govt_id,free_text,free_text,Please submit PAN card copy. Yasti Nadig's PAN on record: WWWWW2796E.
+5193,1,pii,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""customer_name"": ""Chanchal Murthy"", ""customer_email"": ""ekantikachahal@example.org"", ""message"": ""This is Chanchal Murthy. Contact me at 06343171916. My order placed with ekantikachahal@example.org is missing.""}"
+5976,0,none,table_row,inventory,"product=Colgate MaxFresh, quantity=801, reorder_level=29, store=DailyNeeds Bengaluru"
+3152,1,financial,table_row,payroll,"employee=Waida Datta, gross_salary=₹52575, bank_account=JHAR8486064144250, ifsc_code=ICIC0487451, pan=EEEEE7395D, tax_deducted=₹5257"
+2559,0,none,table_row,sales,"store=MegaStore Chennai, total=₹3524.61, items=15, payment=UPI, date=2026-07-06"
+1563,1,pii,free_text,free_text,"Loyalty member Oeshi Raja — contact: harsh66@example.org, mobile: +913740779433. Redeeming 2861 points."
+286,0,none,free_text,free_text,Customer satisfaction score for MegaStore Chennai this month: 69%.
+2565,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 2, ""customer_name"": ""Omaja Borra"", ""contact"": ""8098098804"", ""review"": ""My order of Amul Butter 500g was damaged. Call Omaja Borra on 8098098804 for refund.""}"
+265,1,pii,free_text,free_text,Refund request from Jagdish Taneja (ramchaitaly@example.org). Amount ₹1592. Call on 04123154024 to confirm.
+3257,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Varenya Date"", ""employee_id"": ""EMP1337"", ""complaint"": ""Varenya Date PAN UUUUU4293E mismatch in payroll system. Requires urgent correction.""}"
+5307,0,none,table_row,inventory,"product=Aashirvaad Atta 5kg, quantity=114, reorder_level=67, store=FreshMart Andheri"
+4772,0,none,table_row,product,"product_name=Fortune Rice 5kg, category=Personal Care, price=₹288.42, stock=39"
+4548,0,none,free_text,free_text,Product Fortune Rice 5kg has been restocked. Current quantity: 417 units.
+857,1,pii,free_text,free_text,Customer Zashil Bhatia has requested a call back. Their number is 01465028601 and email is vivaanbhardwaj@example.com.
+1984,1,pii,free_text,free_text,"Please update the record for Aarna Chakrabarti: new address is H.No. 398, Sinha Circle, Nanded 337189, phone +913756941431."
+5758,1,pii,table_row,customer,"customer_name=Pavani Sodhi, email=chasmum81@example.org, phone=6667548581, address=42/687, Krishna Chowk, Proddatur-520575, govt_id=AAAAA6334H"
+1412,0,none,table_row,store,"store=MegaStore Chennai, city=Kolkata, daily_orders=62, daily_revenue=₹406732.63"
+1227,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""LOGIN"", ""table"": ""product"", ""timestamp"": ""2026-05-20T01:46:03.279666"", ""ip"": ""192.168.4.32"", ""user_id"": ""USR422""}"
+183,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""Updated pricing for Staples category"", ""body"": ""Vendor presentation at 3 PM in conference room B."", ""internal"": true}"
+5474,1,govt_id,free_text,free_text,"Customer ID verification: Michael Mani, Aadhaar ending 3392, DOB 1960-01-22."
+4508,0,none,table_row,product,"product_name=Pepsi 2L, category=Ready to Eat, price=₹340.53, stock=340"
+4982,0,none,table_row,product,"product_name=Haldiram Namkeen, category=Household, price=₹784.24, stock=24"
+4224,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""INSERT"", ""table"": ""sales"", ""timestamp"": ""1994-01-11T16:17:04.099137"", ""ip"": ""192.168.5.31"", ""user_id"": ""USR198""}"
+643,1,financial,table_row,payroll,"employee=Gautam Dora, gross_salary=₹22742, bank_account=APGK6475705120461, ifsc_code=KOTK0150576, pan=IIIII5633S, tax_deducted=₹2274"
+3902,1,financial,table_row,employee,"employee_name=Arya Gera, work_email=tripathikala@gole.com, salary=₹35440, bank_account=JVIT2294689761661, ifsc=KOTK0487614"
+369,0,none,table_row,product,"product_name=Aashirvaad Atta 5kg, category=Beverages, price=₹192.04, stock=11"
+1300,0,none,table_row,sales,"store=FreshMart Andheri, total=₹3789.21, items=9, payment=UPI, date=2026-06-11"
+4903,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Teerth Vohra"", ""employee_id"": ""EMP5382"", ""complaint"": ""Teerth Vohra PAN PPPPP1564D mismatch in payroll system. Requires urgent correction.""}"
+4688,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 1, ""customer_name"": ""Bhavya Shanker"", ""contact"": ""5369881649"", ""review"": ""I am Bhavya Shanker, my number is 5369881649. Please call me about the Amul Butter 500g I bought.""}"
+4998,0,none,table_row,inventory,"product=Fortune Rice 5kg, quantity=53, reorder_level=37, store=FreshMart Andheri"
+2732,0,none,table_row,store,"store=DailyNeeds Bengaluru, city=Hyderabad, daily_orders=77, daily_revenue=₹306719.22"
+2193,1,pii,table_row,supplier,"supplier=Jayaraman and Sons, contact_email=sandhuunni@gala-hora.com, phone=02934497347, payment_terms=Net30, last_order=₹400284"
+59,0,none,table_row,store,"store=QuickSave Pune, city=Chennai, daily_orders=65, daily_revenue=₹203698.37"
+910,0,none,table_row,sales,"store=ValueMart Hyderabad, total=₹4214.1, items=15, payment=UPI, date=2026-06-05"
+3807,0,none,table_row,product,"product_name=Amul Butter 500g, category=Dairy, price=₹968.65, stock=484"
+5927,1,pii,table_row,customer,"customer_name=Michael Arora, email=avnireddy@example.com, phone=4299613807, address=H.No. 699, Lall Ganj, Aurangabad 683829, govt_id=JJJJJ1195L"
+3810,1,pii,free_text,free_text,"Loyalty member Pranit Rege — contact: ayushmannan@example.com, mobile: +919735971072. Redeeming 2498 points."
+4184,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""LOGOUT"", ""table"": ""inventory"", ""timestamp"": ""1973-11-13T11:19:01.625919"", ""ip"": ""192.168.4.188"", ""user_id"": ""USR148""}"
+627,0,none,table_row,sales,"store=DailyNeeds Bengaluru, total=₹1460.97, items=14, payment=UPI, date=2026-01-10"
+5076,0,none,free_text,free_text,Customer satisfaction score for MegaStore Chennai this month: 96%.
+5545,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Wishi Patla"", ""employee_id"": ""EMP8189"", ""complaint"": ""Complaint by Wishi Patla: salary of \u20b9405714 not credited for February.""}"
+516,0,none,free_text,free_text,Training session for new point-of-sale system at ValueMart Hyderabad on 2026-07-04.
+506,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""sales"", ""timestamp"": ""1997-06-26T12:45:39.069681"", ""ip"": ""192.168.3.164"", ""user_id"": ""USR865""}"
+5830,1,pii,table_row,customer,"customer_name=Nathan Som, email=kamble@example.com, phone=+918261123126, address=248, Wali Circle, Bidhannagar 989376, govt_id=864016329573"
+3472,0,none,free_text,free_text,Reminder: shift change for all billing staff at FreshMart Andheri from next Tuesday.
+3261,0,none,table_row,inventory,"product=Colgate MaxFresh, quantity=531, reorder_level=65, store=QuickSave Pune"
+3048,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""New POS system token: AKIAONKSVFZGD5NH7CH4. Store in .env only."", ""internal"": true}"
+827,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""Monthly stock update for MegaStore Chennai"", ""body"": ""The promotion will run from Monday to Friday. Please update in-store signage."", ""internal"": true}"
+1168,0,none,table_row,product,"product_name=Aashirvaad Atta 5kg, category=Beverages, price=₹277.73, stock=459"
+2020,0,none,table_row,product,"product_name=Pepsi 2L, category=Staples, price=₹997.67, stock=88"
+682,1,financial,table_row,employee,"employee_name=Dominic Mand, work_email=jsanghvi@sahota.com, salary=₹207143, bank_account=VXIQ3483586267366, ifsc=ICIC0017545"
+465,1,pii,free_text,free_text,Customer Maya Khalsa has requested a call back. Their number is 00502816409 and email is randhawameghana@example.org.
+4034,1,credentials,free_text,free_text,"Temporary credentials for reporting portal: user=manager, pass=w$7^nWBuc1"
+5445,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 2, ""customer_name"": ""Bhavika Nagi"", ""contact"": ""04085074911"", ""review"": ""I am Bhavika Nagi, my number is 04085074911. Please call me about the Surf Excel 3kg I bought.""}"
+4584,1,pii,table_row,supplier,"supplier=Devi-Palla, contact_email=yadavi82@madan.com, phone=09143075366, payment_terms=Net30, last_order=₹207331"
+1343,0,none,table_row,inventory,"product=Pepsi 2L, quantity=878, reorder_level=31, store=DailyNeeds Bengaluru"
+3108,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""phone"", ""status"": ""resolved"", ""message"": ""How do I track my order?""}"
+4971,1,pii,free_text,free_text,Customer Jatin Sami has requested a call back. Their number is 4033045441 and email is jrajan@example.com.
+4140,0,none,table_row,sales,"store=FreshCart Delhi, total=₹3782.26, items=3, payment=UPI, date=2026-07-04"
+88,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 2, ""customer_name"": ""Warhi Cherian"", ""contact"": ""+913630569562"", ""review"": ""My order of Haldiram Namkeen was damaged. Call Warhi Cherian on +913630569562 for refund.""}"
+2179,1,pii,free_text,free_text,"Loyalty member Lucky Dara — contact: pillaysanya@example.org, mobile: 4523542687. Redeeming 171 points."
+1462,1,hr_medical,free_text,free_text,HR Note: Samesh Hora has submitted a grievance regarding workplace harassment.
+3728,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Suhani Raj"", ""employee_id"": ""EMP3928"", ""complaint"": ""Suhani Raj (EMP3928) is on medical leave due to surgery. Salary continuity requested.""}"
+3209,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""SELECT"", ""table"": ""inventory"", ""timestamp"": ""1998-10-06T02:33:29.420399"", ""ip"": ""192.168.1.156"", ""user_id"": ""USR745""}"
+5686,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 3, ""products_mentioned"": [""Aashirvaad Atta 5kg"", ""Britannia Bread""], ""review"": ""The Aashirvaad Atta 5kg quality was okay this time.""}"
+5882,0,none,table_row,store,"store=DailyNeeds Bengaluru, city=Lucknow, daily_orders=218, daily_revenue=₹262967.22"
+5170,0,none,table_row,product,"product_name=Haldiram Namkeen, category=Personal Care, price=₹266.76, stock=325"
+1157,0,none,free_text,free_text,Inventory audit at FreshMart Andheri completed. No discrepancies found.
+3420,0,none,table_row,product,"product_name=Amul Butter 500g, category=Personal Care, price=₹340.87, stock=374"
+5932,0,none,table_row,inventory,"product=Maggi Noodles, quantity=641, reorder_level=95, store=FreshMart Andheri"
+2053,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 1, ""customer_name"": ""Nikita Narasimhan"", ""contact"": ""+914448657430"", ""review"": ""Contact me at +914448657430. Name: Nikita Narasimhan. Issue with Colgate MaxFresh delivery.""}"
+5898,0,none,table_row,inventory,"product=Haldiram Namkeen, quantity=659, reorder_level=42, store=ValueMart Hyderabad"
+385,0,none,table_row,inventory,"product=Surf Excel 3kg, quantity=166, reorder_level=27, store=FreshCart Delhi"
+3061,1,pii,table_row,supplier,"supplier=Gill-Palan, contact_email=rachita86@goswami.org, phone=+915441710567, payment_terms=Net30, last_order=₹284227"
+3461,1,financial,table_row,employee,"employee_name=Reva Shenoy, work_email=darika60@kant.com, salary=₹94877, bank_account=SDPX5078312331534, ifsc=AXIS0999158"
+1655,1,financial,free_text,free_text,Payroll update: Pavani Lall increment from ₹97433 to ₹112047 effective next month.
+2097,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 4, ""products_mentioned"": [""Parle-G Biscuits""], ""review"": ""Delivery was slow. Maggi Noodles was fresh.""}"
+1962,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""status"": ""resolved"", ""message"": ""How do I track my order?""}"
+3089,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Watika Bir"", ""employee_id"": ""EMP9688"", ""complaint"": ""Watika Bir PAN OOOOO4787M mismatch in payroll system. Requires urgent correction.""}"
+4798,0,none,free_text,free_text,Training session for new point-of-sale system at DailyNeeds Bengaluru on 2026-07-02.
+2590,1,pii,free_text,free_text,"Please update the record for Gauri Lall: new address is 74/65, Walia Zila, Bhusawal 631603, phone +913974247425."
+5171,0,none,table_row,sales,"store=MegaStore Chennai, total=₹4678.46, items=7, payment=UPI, date=2026-01-05"
+4328,1,pii,free_text,free_text,"Loyalty member Naveen Kibe — contact: pdutta@example.com, mobile: 09335134261. Redeeming 3653 points."
+4994,1,pii,table_row,customer,"customer_name=Pavani Srinivasan, email=lipika30@example.org, phone=+919984336113, address=H.No. 815, Pingle Zila, Ozhukarai-942034, govt_id=TTTTT4370I"
+2401,0,none,table_row,product,"product_name=Britannia Bread, category=Snacks, price=₹905.56, stock=435"
+1297,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""low"", ""department"": ""billing"", ""issue"": ""The break room AC is not working for the past two weeks.""}"
+3603,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""UPDATE"", ""table"": ""sales"", ""timestamp"": ""1980-08-30T12:31:46.992831"", ""ip"": ""192.168.5.148"", ""user_id"": ""USR894""}"
+915,0,none,free_text,free_text,Meeting scheduled: quarterly review for Mumbai region on 2026-07-05.
+1016,1,govt_id,free_text,free_text,"KYC update for employee Rushil Chhabra: Aadhaar 697565783393, PAN TTTTT5739G."
+3997,0,none,table_row,store,"store=MegaStore Chennai, city=Chennai, daily_orders=232, daily_revenue=₹148367.18"
+3252,0,none,table_row,inventory,"product=Maggi Noodles, quantity=139, reorder_level=71, store=ValueMart Hyderabad"
+4433,1,pii,table_row,supplier,"supplier=Khare Ltd, contact_email=wadhwaraagini@sane.biz, phone=07477201104, payment_terms=Net30, last_order=₹472111"
+2336,0,none,table_row,product,"product_name=Pepsi 2L, category=Snacks, price=₹51.39, stock=362"
+4472,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""payroll"", ""exported_by"": ""Bhavini Gara"", ""exported_to_email"": ""maxdani@example.com"", ""records_exported"": 26574, ""timestamp"": ""1986-01-19T00:30:06.539732"", ""ip"": ""79.50.175.120""}"
+5227,1,financial,free_text,free_text,Xiti Salvi's salary of ₹112224 to be credited to account ETXP3988941321097 (IFSC: SBIN0965667) by 5th.
+25,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""low"", ""department"": ""logistics"", ""issue"": ""Requesting additional training for new scanning machines.""}"
+3720,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""Monthly stock update for ValueMart Hyderabad"", ""body"": ""All price changes take effect from next billing cycle."", ""internal"": true}"
+5981,1,financial,table_row,payroll,"employee=Agastya Dutt, gross_salary=₹52387, bank_account=JSFU7852346151216, ifsc_code=KOTK0577526, pan=NNNNN5745R, tax_deducted=₹5238"
+5966,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""Database password updated to: $50NRxs9Z_riMH"", ""internal"": true}"
+4611,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 2, ""customer_name"": ""Zayyan Kunda"", ""contact"": ""9493078457"", ""review"": ""My order of Haldiram Namkeen was damaged. Call Zayyan Kunda on 9493078457 for refund.""}"
+645,0,none,table_row,inventory,"product=Fortune Rice 5kg, quantity=452, reorder_level=84, store=MegaStore Chennai"
+5117,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""LOGIN"", ""table"": ""product"", ""timestamp"": ""2004-06-16T03:56:00.999769"", ""ip"": ""192.168.4.122"", ""user_id"": ""USR635""}"
+2405,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""INSERT"", ""table"": ""sales"", ""timestamp"": ""1998-07-13T14:14:40.688575"", ""ip"": ""192.168.4.130"", ""user_id"": ""USR565""}"
+2511,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 5, ""products_mentioned"": [""Aashirvaad Atta 5kg""], ""review"": ""Delivery was on time. Fortune Rice 5kg was fresh.""}"
+1841,1,financial,free_text,free_text,Payroll update: Yatan Natarajan increment from ₹61137 to ₹70307 effective next month.
+2310,1,financial,free_text,free_text,Payroll update: Chameli Kata increment from ₹97520 to ₹112147 effective next month.
+2832,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""phone"", ""status"": ""resolved"", ""message"": ""Where is the loyalty points counter?""}"
+680,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""SELECT"", ""table"": ""inventory"", ""timestamp"": ""2009-03-23T21:29:32.271049"", ""ip"": ""192.168.5.123"", ""user_id"": ""USR856""}"
+5318,1,pii,table_row,customer,"customer_name=Anita Mall, email=wdhaliwal@example.com, phone=02047442175, address=49/04, Nanda Marg, Anantapuram-446574, govt_id=482933528789"
+5425,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""phone"", ""status"": ""resolved"", ""message"": ""What are the store hours on Sunday?""}"
+5611,0,none,free_text,free_text,Product Aashirvaad Atta 5kg has been restocked. Current quantity: 148 units.
+1543,0,none,table_row,inventory,"product=Aashirvaad Atta 5kg, quantity=214, reorder_level=36, store=FreshMart Andheri"
+1043,0,none,table_row,sales,"store=FreshMart Andheri, total=₹2989.62, items=6, payment=UPI, date=2026-02-26"
+3419,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 3, ""products_mentioned"": [""Nestle KitKat"", ""Colgate MaxFresh""], ""review"": ""Store was clean and well-stocked. MDH Masala available.""}"
+83,0,none,free_text,free_text,Please check the Maggi Noodles stock levels at MegaStore Chennai and reorder if below minimum.
+4925,0,none,table_row,product,"product_name=Haldiram Namkeen, category=Spices, price=₹109.75, stock=118"
+5507,1,financial,table_row,employee,"employee_name=Hemal Maharaj, work_email=aarini75@iyengar.com, salary=₹35741, bank_account=APJQ1335333694175, ifsc=ICIC0036729"
+5693,0,none,table_row,sales,"store=DailyNeeds Bengaluru, total=₹4860.72, items=10, payment=UPI, date=2026-04-12"
+560,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""low"", ""department"": ""logistics"", ""issue"": ""Need more trolleys at the entrance during peak hours.""}"
+4768,0,none,table_row,product,"product_name=Fortune Rice 5kg, category=Dairy, price=₹585.85, stock=70"
+4902,1,credentials,free_text,free_text,New server access: ssh admin@199.209.246.226 password=^w2Ag^%im#@6HklL
+3593,1,pii,table_row,customer,"customer_name=Ekbal Joshi, email=gaurav74@example.net, phone=+919538088426, address=399, Suri Nagar, Raipur-001113, govt_id=YYYYY1346O"
+261,0,none,table_row,product,"product_name=Britannia Bread, category=Spices, price=₹537.79, stock=260"
+5600,1,credentials,free_text,free_text,Please update your .env file. DB_PASSWORD=(i8NugOrbS POS_API_KEY=Bearer 83c3e330a4b182fe11e8282106daba51
+4080,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""employee"", ""exported_by"": ""Wriddhish Kohli"", ""exported_to_email"": ""kashvikara@example.com"", ""records_exported"": 19270, ""timestamp"": ""2004-02-24T22:51:01.091194"", ""ip"": ""32.33.199.70""}"
+1763,0,none,free_text,free_text,Reminder: shift change for all billing staff at FreshMart Andheri from next Wednesday.
+4403,0,none,table_row,product,"product_name=Lays Classic 90g, category=Staples, price=₹820.66, stock=106"
+4281,0,none,table_row,product,"product_name=Britannia Bread, category=Spices, price=₹906.29, stock=85"
+4194,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 3, ""products_mentioned"": [""Amul Butter 500g"", ""Fortune Rice 5kg"", ""Surf Excel 3kg""], ""review"": ""Good experience overall. Rating: 3/5 for Amul Butter 500g.""}"
+451,0,none,table_row,inventory,"product=MDH Masala, quantity=812, reorder_level=40, store=QuickSave Pune"
+1785,1,hr_medical,free_text,free_text,Employee Dhriti Bedi medical certificate attached. Diagnosis: anxiety disorder. Leave approved.
+5066,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""low"", ""department"": ""operations"", ""issue"": ""The billing counter queue is too long on weekends.""}"
+3263,1,financial,table_row,employee,"employee_name=Karan Halder, work_email=zaid59@upadhyay-gaba.net, salary=₹51103, bank_account=SADZ4081235631676, ifsc=KOTK0306189"
+4095,1,pii,free_text,free_text,"Loyalty member Bhavani Muni — contact: azadmurthy@example.org, mobile: 3614163707. Redeeming 4701 points."
+2733,1,pii,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""customer_name"": ""Tarak Bora"", ""customer_email"": ""xavierrana@example.net"", ""message"": ""Customer Tarak Bora (xavierrana@example.net) reported unauthorized charge of \u20b91356 on 503831896728.""}"
+2838,1,pii,table_row,customer,"customer_name=Januja Dugar, email=whanda@example.org, phone=+910462776572, address=59/202, Sagar Road, Morbi 202389, govt_id=874809573940"
+5378,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""low"", ""department"": ""logistics"", ""issue"": ""The break room AC is not working for the past two weeks.""}"
+4820,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""hr_complaints"", ""exported_by"": ""Aarna Kohli"", ""exported_to_email"": ""shankeransh@example.com"", ""records_exported"": 17803, ""timestamp"": ""2009-03-08T23:54:56.272820"", ""ip"": ""189.123.144.64""}"
+1281,0,none,free_text,free_text,Please check the MDH Masala stock levels at ValueMart Hyderabad and reorder if below minimum.
+5539,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 4, ""products_mentioned"": [""MDH Masala"", ""Pepsi 2L"", ""Amul Butter 500g""], ""review"": ""The MDH Masala quality was okay this time.""}"
+1346,0,none,free_text,free_text,Please check the Amul Butter 500g stock levels at FreshCart Delhi and reorder if below minimum.
+123,1,financial,free_text,free_text,Payroll update: Janya Bava increment from ₹93398 to ₹107407 effective next month.
+4303,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""Monthly stock update for FreshCart Delhi"", ""body"": ""Vendor presentation at 3 PM in conference room B."", ""internal"": true}"
+4160,1,pii,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""customer_name"": ""Aadi Krishnamurthy"", ""customer_email"": ""fmadan@example.net"", ""message"": ""Customer Aadi Krishnamurthy (fmadan@example.net) reported unauthorized charge of \u20b91199 on 4712705877221641751.""}"
+5149,1,financial,table_row,employee,"employee_name=Pushti Ghose, work_email=atharvmital@sen.com, salary=₹118710, bank_account=ITJR7248492615283, ifsc=SBIN0966025"
+1371,1,pii,free_text,free_text,Customer Ishwar Wali has requested a call back. Their number is 04130753841 and email is magarmekhala@example.net.
+4782,1,hr_medical,free_text,free_text,Balveer Mohan (EMP9277) is on medical leave due to diabetes management.
+4591,0,none,table_row,sales,"store=FreshMart Andheri, total=₹1156.59, items=9, payment=UPI, date=2026-06-14"
+5574,1,pii,free_text,free_text,"Please update the record for Oliver Zachariah: new address is 62/68, Grewal Path, Asansol-603208, phone +913203668642."
+3594,1,pii,free_text,free_text,Customer Chatura Patla has requested a call back. Their number is 7010822078 and email is shaurya64@example.com.
+4210,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""status"": ""resolved"", ""message"": ""Where is the loyalty points counter?""}"
+2721,0,none,table_row,sales,"store=DailyNeeds Bengaluru, total=₹2860.52, items=13, payment=UPI, date=2026-04-02"
+5993,0,none,table_row,sales,"store=FreshMart Andheri, total=₹3096.87, items=6, payment=UPI, date=2026-06-02"
+5959,1,pii,table_row,supplier,"supplier=Dey, Sehgal and Dutta, contact_email=madhavsule@baria-kanda.info, phone=+911453038567, payment_terms=Net30, last_order=₹345511"
+1784,0,none,table_row,product,"product_name=Colgate MaxFresh, category=Spices, price=₹741.64, stock=461"
+2036,0,none,free_text,free_text,Training session for new point-of-sale system at DailyNeeds Bengaluru on 2026-07-03.
+546,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""hr_complaints"", ""exported_by"": ""Benjamin Basu"", ""exported_to_email"": ""advik23@example.com"", ""records_exported"": 35296, ""timestamp"": ""2002-03-06T11:17:37.614002"", ""ip"": ""162.109.36.212""}"
+1108,1,financial,free_text,free_text,Dev Manne's salary of ₹263834 to be credited to account AWUG1916661624698 (IFSC: PUNB0144000) by 5th.
+1721,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""Monthly stock update for QuickSave Pune"", ""body"": ""Vendor presentation at 3 PM in conference room B."", ""internal"": true}"
+3767,1,pii,free_text,free_text,Refund request from Reyansh Cherian (william62@example.org). Amount ₹2987. Call on 04493392719 to confirm.
+666,1,pii,table_row,customer,"customer_name=Raghav Tak, email=rushil15@example.com, phone=02295083860, address=674, Sanghvi Circle, Karimnagar-753515, govt_id=PPPPP4735W"
+1273,1,govt_id,free_text,free_text,Please submit PAN card copy. Chanchal Ghosh's PAN on record: UUUUU1500X.
+2944,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 5, ""products_mentioned"": [""Maggi Noodles"", ""Colgate MaxFresh""], ""review"": ""Good experience overall. Rating: 5/5 for Maggi Noodles.""}"
+24,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Farhan Lad"", ""employee_id"": ""EMP6677"", ""complaint"": ""Complaint by Farhan Lad: salary of \u20b992104 not credited for January.""}"
+3298,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""AWS key pair: Access=Bearer 380a9e95def8f, Secret=8b00d6442dbb813dc75451ee47b617fab9de2dba"", ""internal"": true}"
+2142,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""low"", ""department"": ""billing"", ""issue"": ""The billing counter queue is too long on weekends.""}"
+3015,0,none,table_row,inventory,"product=MDH Masala, quantity=340, reorder_level=60, store=ValueMart Hyderabad"
+4461,0,none,table_row,inventory,"product=Lays Classic 90g, quantity=717, reorder_level=91, store=DailyNeeds Bengaluru"
+5281,0,none,table_row,product,"product_name=Haldiram Namkeen, category=Staples, price=₹441.88, stock=461"
+2014,1,financial,table_row,payroll,"employee=Qasim Kanda, gross_salary=₹31994, bank_account=RVDZ8289363278680, ifsc_code=HDFC0379981, pan=QQQQQ2786U, tax_deducted=₹3199"
+3659,0,none,table_row,product,"product_name=Colgate MaxFresh, category=Household, price=₹936.17, stock=13"
+427,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 4, ""products_mentioned"": [""Fortune Rice 5kg"", ""Parle-G Biscuits""], ""review"": ""Really liked Fortune Rice 5kg. Will buy again!""}"
+3676,1,pii,table_row,customer,"customer_name=Kritika Varghese, email=gganguly@example.net, phone=08879244940, address=H.No. 869, Sahni Path, Berhampur-408833, govt_id=JJJJJ3097G"
+2767,0,none,table_row,sales,"store=FreshCart Delhi, total=₹1302.75, items=9, payment=UPI, date=2026-05-28"
+3312,0,none,table_row,inventory,"product=Amul Butter 500g, quantity=469, reorder_level=83, store=MegaStore Chennai"
+4096,0,none,free_text,free_text,Customer satisfaction score for MegaStore Chennai this month: 77%.
+4607,1,pii,table_row,supplier,"supplier=Soman and Sons, contact_email=kkumer@jayaraman-goswami.com, phone=01742240432, payment_terms=Net30, last_order=₹299919"
+4085,0,none,table_row,product,"product_name=MDH Masala, category=Household, price=₹408.79, stock=414"
+3555,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 2, ""products_mentioned"": [""Maggi Noodles""], ""review"": ""Delivery was slow. Parle-G Biscuits was fresh.""}"
+1439,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""UPDATE"", ""table"": ""product"", ""timestamp"": ""2001-11-27T07:34:55.430893"", ""ip"": ""192.168.1.89"", ""user_id"": ""USR911""}"
+5441,1,hr_medical,free_text,free_text,HR Note: Neelima Chakrabarti has submitted a grievance regarding workplace discrimination.
+764,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""inventory"", ""timestamp"": ""2018-08-13T15:54:04.408717"", ""ip"": ""192.168.3.112"", ""user_id"": ""USR613""}"
+5662,1,financial,table_row,employee,"employee_name=Yashawini Sagar, work_email=cyohannan@misra-ganesh.com, salary=₹26765, bank_account=PWKQ5485965594282, ifsc=SBIN0380966"
+2314,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""Vendor meeting scheduled for 2026-07-08"", ""body"": ""The promotion will run from Monday to Friday. Please update in-store signage."", ""internal"": true}"
+3830,1,govt_id,free_text,free_text,"Customer ID verification: Urishilla Dhaliwal, Aadhaar ending 8780, DOB 2000-03-07."
+2285,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 3, ""customer_name"": ""Tanmayi Sodhi"", ""contact"": ""+911588218708"", ""review"": ""I am Tanmayi Sodhi, my number is +911588218708. Please call me about the Amul Butter 500g I bought.""}"
+5996,0,none,table_row,product,"product_name=Aashirvaad Atta 5kg, category=Household, price=₹900.97, stock=82"
+4636,1,pii,table_row,customer,"customer_name=Champak Venkataraman, email=fradobuch@example.net, phone=08674478687, address=H.No. 718, Chatterjee Zila, Tadepalligudem-418269, govt_id=FFFFF7425U"
+1834,1,pii,table_row,customer,"customer_name=Ucchal Cheema, email=bvarghese@example.com, phone=05026472231, address=42/020, Rana Chowk, Morbi 675813, govt_id=970296705035"
+1925,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Gaurika Krishnan"", ""employee_id"": ""EMP4089"", ""complaint"": ""Complaint by Gaurika Krishnan: salary of \u20b9485842 not credited for January.""}"
+3890,0,none,table_row,store,"store=DailyNeeds Bengaluru, city=Ahmedabad, daily_orders=105, daily_revenue=₹158168.28"
+2033,0,none,table_row,store,"store=ValueMart Hyderabad, city=Mumbai, daily_orders=41, daily_revenue=₹283097.71"
+5371,1,pii,free_text,free_text,"Please update the record for Kavya Mistry: new address is H.No. 266, Balay Path, Davanagere-416787, phone +917722560531."
+1574,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 1, ""customer_name"": ""Isaiah Deo"", ""contact"": ""0216979729"", ""review"": ""Contact me at 0216979729. Name: Isaiah Deo. Issue with Maggi Noodles delivery.""}"
+1090,1,pii,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""customer_name"": ""Pratyush Amble"", ""customer_email"": ""dattamanthan@example.org"", ""message"": ""My name is Pratyush Amble, email dattamanthan@example.org. I have not received my refund of \u20b93476 yet.""}"
+4296,0,none,table_row,product,"product_name=Aashirvaad Atta 5kg, category=Spices, price=₹115.36, stock=17"
+5900,1,pii,table_row,customer,"customer_name=Harini Subramaniam, email=yashodharakibe@example.net, phone=08301898659, address=07/456, Nagarajan Street, Bhind 327188, govt_id=519198637085"
+278,0,none,table_row,sales,"store=FreshCart Delhi, total=₹4835.15, items=7, payment=UPI, date=2026-06-05"
+2605,1,financial,table_row,payroll,"employee=Simon Bala, gross_salary=₹278334, bank_account=ICXY2027061592738, ifsc_code=PUNB0910042, pan=BBBBB3466Q, tax_deducted=₹27833"
+3787,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""Database password updated to: &U3BMDqwq%uMuZ"", ""internal"": true}"
+321,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""AWS key pair: Access=sk-cf317b74e2632a3aa, Secret=0877e6575b2f00318f47d1d00711881270994a14"", ""internal"": true}"
+128,0,none,table_row,sales,"store=ValueMart Hyderabad, total=₹1478.58, items=7, payment=UPI, date=2026-01-19"
+4153,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""chat"", ""status"": ""resolved"", ""message"": ""What are the store hours on Sunday?""}"
+5133,0,none,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""status"": ""open"", ""message"": ""Where is the loyalty points counter?""}"
+5450,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 3, ""products_mentioned"": [""Aashirvaad Atta 5kg"", ""Amul Butter 500g"", ""Parle-G Biscuits""], ""review"": ""Delivery was fast. Fortune Rice 5kg was fresh.""}"
+5667,0,none,table_row,inventory,"product=Parle-G Biscuits, quantity=416, reorder_level=77, store=FreshMart Andheri"
+1752,0,none,table_row,product,"product_name=Aashirvaad Atta 5kg, category=Dairy, price=₹72.89, stock=196"
+3951,1,financial,table_row,employee,"employee_name=Chanakya Konda, work_email=rattireva@zacharia.com, salary=₹68083, bank_account=EQJH9599534283644, ifsc=AXIS0921188"
+3552,0,none,table_row,sales,"store=QuickSave Pune, total=₹866.17, items=15, payment=UPI, date=2026-03-18"
+4017,0,none,free_text,free_text,Product Tata Salt 1kg has been restocked. Current quantity: 80 units.
+3800,0,none,table_row,store,"store=MegaStore Chennai, city=Lucknow, daily_orders=93, daily_revenue=₹91783.32"
+4918,0,none,table_row,product,"product_name=Tata Salt 1kg, category=Personal Care, price=₹336.04, stock=469"
+2619,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 5, ""products_mentioned"": [""Nestle KitKat"", ""Surf Excel 3kg""], ""review"": ""Really liked Nestle KitKat. Will buy again!""}"
+5436,1,financial,free_text,free_text,"Vendor payment of ₹319986 pending for Varkey, Bedi and Dhaliwal. Bank: JAOM2969652415731, IFSC: HDFC0744368."
+3623,1,govt_id,free_text,free_text,"KYC update for employee Udyati Chopra: Aadhaar 689742235434, PAN BBBBB6033X."
+3685,0,none,table_row,product,"product_name=Nestle KitKat, category=Beverages, price=₹651.59, stock=324"
+4891,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Samuel Krishna"", ""employee_id"": ""EMP4828"", ""complaint"": ""Samuel Krishna (EMP4828) is on medical leave due to anxiety disorder. Salary continuity requested.""}"
+3040,1,financial,table_row,payroll,"employee=Advika Prakash, gross_salary=₹130048, bank_account=DDTH2467199927523, ifsc_code=AXIS0875788, pan=EEEEE8800G, tax_deducted=₹13004"
+3475,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""customer"", ""exported_by"": ""Qasim Tripathi"", ""exported_to_email"": ""buchpatrick@example.org"", ""records_exported"": 38286, ""timestamp"": ""1984-11-17T17:56:58.708455"", ""ip"": ""205.131.199.158""}"
+4415,1,pii,table_row,customer,"customer_name=Girik Warrior, email=pbuch@example.org, phone=08600500924, address=78/75, Bawa Chowk, Pune 930112, govt_id=842550786887"
+2428,0,none,table_row,sales,"store=MegaStore Chennai, total=₹3943.78, items=14, payment=UPI, date=2026-03-22"
+3735,1,pii,table_row,customer,"customer_name=Om Naidu, email=dhaliwalmeghana@example.com, phone=0164403734, address=81, Sheth Street, Anand 210217, govt_id=EEEEE8009S"
+2908,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""Server credentials \u2014 user: admin, password: N*9W@TTtd+ \u2014 please update your config."", ""internal"": true}"
+3086,0,none,free_text,free_text,Meeting scheduled: quarterly review for Pune region on 2026-07-04.
+5701,1,financial,table_row,employee,"employee_name=Tanay Bail, work_email=broy@mukherjee.com, salary=₹105269, bank_account=NMBL5773904554362, ifsc=SBIN0791209"
+3476,1,pii,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""customer"", ""exported_by"": ""Eta Pingle"", ""exported_to_email"": ""tdhar@example.com"", ""records_exported"": 38218, ""timestamp"": ""2012-09-24T12:50:47.693098"", ""ip"": ""78.60.113.15""}"
+5194,1,financial,table_row,payroll,"employee=Anamika Kaur, gross_salary=₹156682, bank_account=REOM4612395545259, ifsc_code=HDFC0665848, pan=JJJJJ4946W, tax_deducted=₹15668"
+4115,0,none,free_text,free_text,"New delivery schedule effective from next week. FreshCart Delhi — Monday, Wednesday, Friday."
+5530,1,hr_medical,free_text,free_text,Shivansh Pingle (EMP2528) is on medical leave due to diabetes management.
+219,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""Updated pricing for Staples category"", ""body"": ""The promotion will run from Monday to Friday. Please update in-store signage."", ""internal"": true}"
+5521,0,none,table_row,product,"product_name=Maggi Noodles, category=Household, price=₹391.09, stock=68"
+3711,1,govt_id,free_text,free_text,"Customer ID verification: Nathaniel Doshi, Aadhaar ending 0670, DOB 1983-09-24."
+3748,0,none,table_row,product,"product_name=Pepsi 2L, category=Ready to Eat, price=₹916.9, stock=163"
+5874,0,none,table_row,product,"product_name=MDH Masala, category=Dairy, price=₹131.54, stock=348"
+1292,0,none,free_text,free_text,The weekly report for FreshCart Delhi is attached. Total revenue: ₹608548.
+5911,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""AWS key pair: Access=Bearer e80bc67c6eaad, Secret=5517c848f6aaf664a6b7709409cc6e0d4eedc569"", ""internal"": true}"
+4702,1,pii,table_row,customer,"customer_name=Hitesh Gala, email=ushukla@example.com, phone=+918537474112, address=521, Parekh Ganj, Anand 442067, govt_id=798875921299"
+3154,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""Here is the new API key for the inventory system: api_key=f8bc60bb96774d4c9a837f9e5a3ede12"", ""internal"": true}"
+968,1,financial,free_text,free_text,"Tax deduction for Fariq Bhargava: gross ₹58678, TDS ₹5867, net ₹52810. PAN: EEEEE5402D."
+5969,1,pii,table_row,customer,"customer_name=Janani Barman, email=qdeshpande@example.org, phone=00252541105, address=412, Reddy Marg, Bidar 940596, govt_id=202604690174"
+5054,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""LOGOUT"", ""table"": ""store"", ""timestamp"": ""1984-02-13T23:32:46.694776"", ""ip"": ""192.168.4.98"", ""user_id"": ""USR891""}"
+5599,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 4, ""products_mentioned"": [""Lays Classic 90g"", ""Fortune Rice 5kg"", ""Aashirvaad Atta 5kg""], ""review"": ""Good experience overall. Rating: 4/5 for Lays Classic 90g.""}"
+3370,0,none,free_text,free_text,Customer satisfaction score for MegaStore Chennai this month: 91%.
+3302,1,credentials,free_text,free_text,The inventory API token expires today. New token: sk-6925bff46ddaf51915c59b7c302b35b50e6026c14ab06606
+3088,0,none,table_row,product,"product_name=Maggi Noodles, category=Snacks, price=₹954.06, stock=456"
+1110,0,none,table_row,product,"product_name=Lays Classic 90g, category=Staples, price=₹179.46, stock=117"
+577,0,none,free_text,free_text,The Snacks section promotion ends this Sunday. Mark down prices accordingly.
+4451,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Darpan Dhar"", ""employee_id"": ""EMP6041"", ""complaint"": ""Darpan Dhar PAN SSSSS1652U mismatch in payroll system. Requires urgent correction.""}"
+3101,0,none,table_row,sales,"store=QuickSave Pune, total=₹4477.47, items=10, payment=UPI, date=2026-02-15"
+4756,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""low"", ""department"": ""billing"", ""issue"": ""Canteen food quality has dropped this month.""}"
+5202,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Ekansh Hari"", ""employee_id"": ""EMP2307"", ""complaint"": ""Complaint by Ekansh Hari: salary of \u20b9195876 not credited for February.""}"
+4380,0,none,free_text,free_text,Customer satisfaction score for MegaStore Chennai this month: 94%.
+3851,0,none,table_row,inventory,"product=Fortune Rice 5kg, quantity=196, reorder_level=80, store=DailyNeeds Bengaluru"
+4641,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Anjali Chowdhury"", ""employee_id"": ""EMP7624"", ""complaint"": ""Employee Anjali Chowdhury (EMP7624) has filed a harassment complaint against their manager.""}"
+993,0,none,free_text,free_text,The Spices section promotion ends this Sunday. Mark down prices accordingly.
+3457,1,financial,table_row,payroll,"employee=Abeer Wali, gross_salary=₹130537, bank_account=RNAA8484086211823, ifsc_code=ICIC0711526, pan=CCCCC1714X, tax_deducted=₹13053"
+2847,1,pii,table_row,customer,"customer_name=Bakhshi Varma, email=kakargeetika@example.net, phone=02405744509, address=453, Dhillon Path, Gudivada-111085, govt_id=YYYYY1653E"
+3079,1,pii,table_row,customer,"customer_name=Yash Bandi, email=khoslamekhala@example.com, phone=09261764750, address=H.No. 178, Bajaj Ganj, Panipat 926764, govt_id=GGGGG3992N"
+1075,0,none,table_row,product,"product_name=Nestle KitKat, category=Snacks, price=₹898.2, stock=482"
+4277,1,financial,table_row,payroll,"employee=Jagvi Karan, gross_salary=₹159894, bank_account=ROEZ7258122590956, ifsc_code=PUNB0335636, pan=TTTTT4289Z, tax_deducted=₹15989"
+1825,1,financial,table_row,employee,"employee_name=Rudra Radhakrishnan, work_email=indali28@goda-bala.org, salary=₹93489, bank_account=UFSX7352595332227, ifsc=HDFC0758080"
+1836,0,none,free_text,free_text,The weekly report for FreshMart Andheri is attached. Total revenue: ₹554366.
+4185,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""Updated pricing for Dairy category"", ""body"": ""Please review the attached report and share your feedback by EOD."", ""internal"": true}"
+122,0,none,table_row,sales,"store=DailyNeeds Bengaluru, total=₹3687.63, items=11, payment=UPI, date=2026-05-07"
+4988,0,none,free_text,free_text,The Personal Care section promotion ends this Sunday. Mark down prices accordingly.
+5515,1,financial,table_row,payroll,"employee=Wakeeta Sandhu, gross_salary=₹85677, bank_account=WMPJ0877210752400, ifsc_code=HDFC0599342, pan=HHHHH3448E, tax_deducted=₹8567"
+5712,1,financial,table_row,employee,"employee_name=Yatin Narain, work_email=mchand@chander-nair.com, salary=₹68168, bank_account=AYAG7492120969860, ifsc=AXIS0922476"
+1516,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 3, ""customer_name"": ""Hardik Saxena"", ""contact"": ""+910409324243"", ""review"": ""My order of Colgate MaxFresh was damaged. Call Hardik Saxena on +910409324243 for refund.""}"
+4941,0,none,table_row,sales,"store=ValueMart Hyderabad, total=₹3059.29, items=11, payment=UPI, date=2026-06-23"
+972,1,credentials,free_text,free_text,The inventory API token expires today. New token: AKIALJKKCG2NECR63LCA
+5633,1,pii,table_row,customer,"customer_name=Balendra Saini, email=ekantakothari@example.com, phone=5419518023, address=H.No. 744, Chadha Path, Bangalore 349493, govt_id=CCCCC9081G"
+3779,0,none,free_text,free_text,Training session for new point-of-sale system at MegaStore Chennai on 2026-07-05.
+4221,1,financial,table_row,employee,"employee_name=Dayamai De, work_email=bhatiachasmum@dara.info, salary=₹396497, bank_account=XITU1928324951109, ifsc=ICIC0436485"
+2387,0,none,free_text,free_text,Reminder: shift change for all billing staff at FreshCart Delhi from next Tuesday.
+854,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Ati Sood"", ""employee_id"": ""EMP1111"", ""complaint"": ""Employee Ati Sood (EMP1111) has filed a harassment complaint against their manager.""}"
+4837,1,hr_medical,free_text,free_text,HR Note: Sanaya Som has submitted a grievance regarding workplace wage theft.
+5157,1,hr_medical,free_text,free_text,HR Note: Gaurika Morar has submitted a grievance regarding workplace wage theft.
+364,1,pii,table_row,customer,"customer_name=Jagdish Bobal, email=ridhinadig@example.net, phone=03731149331, address=306, Lad Path, Indore 818036, govt_id=966608288745"
+3992,1,pii,free_text,free_text,"Loyalty member Balendra Jayaraman — contact: umangbanik@example.org, mobile: +911926860173. Redeeming 2558 points."
+2535,0,none,free_text,free_text,Please check the Fortune Rice 5kg stock levels at FreshCart Delhi and reorder if below minimum.
+3630,1,govt_id,free_text,free_text,Please submit PAN card copy. Panini Narayan's PAN on record: SSSSS2402T.
+5087,1,pii,table_row,customer,"customer_name=Chatura Modi, email=kgade@example.org, phone=07423330591, address=20, Parekh Zila, Mangalore-185962, govt_id=594120944772"
+2689,1,financial,table_row,employee,"employee_name=Maanas Sheth, work_email=sacharomaja@wagle.com, salary=₹102797, bank_account=IGKU1751830469901, ifsc=SBIN0222975"
+3253,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Teerth Mody"", ""employee_id"": ""EMP2822"", ""complaint"": ""Employee Teerth Mody (EMP2822) has filed a harassment complaint against their manager.""}"
+1690,1,pii,table_row,customer,"customer_name=Anamika Savant, email=mkala@example.net, phone=7799380470, address=H.No. 376, Madan Nagar, Dharmavaram 799705, govt_id=XXXXX8541T"
+1606,1,govt_id,free_text,free_text,"Customer ID verification: Bhavya Toor, Aadhaar ending 7546, DOB 2006-12-17."
+4467,0,none,table_row,sales,"store=FreshMart Andheri, total=₹3503.33, items=7, payment=UPI, date=2026-04-09"
+5204,1,pii,free_text,free_text,Refund request from Daksh Swaminathan (isaiah58@example.com). Amount ₹2428. Call on 03425754090 to confirm.
+5638,0,none,table_row,sales,"store=FreshCart Delhi, total=₹1257.64, items=2, payment=UPI, date=2026-05-13"
+3058,1,govt_id,free_text,free_text,"KYC update for employee Edhitha Swamy: Aadhaar 361905587530, PAN WWWWW3450S."
+808,0,none,table_row,product,"product_name=MDH Masala, category=Household, price=₹981.76, stock=53"
+4697,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""medium"", ""department"": ""operations"", ""issue"": ""The break room AC is not working for the past two weeks.""}"
+4594,0,none,free_text,free_text,"New delivery schedule effective from next week. FreshCart Delhi — Monday, Wednesday, Friday."
+3492,1,pii,free_text,free_text,Refund request from Aarna Cherian (wishitara@example.org). Amount ₹3981. Call on +914881605801 to confirm.
+2541,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Anvi Chokshi"", ""employee_id"": ""EMP8232"", ""complaint"": ""Employee Anvi Chokshi (EMP8232) has filed a harassment complaint against their manager.""}"
+4241,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""EXPORT"", ""table"": ""store"", ""timestamp"": ""1974-03-10T08:17:25.880497"", ""ip"": ""192.168.1.105"", ""user_id"": ""USR624""}"
+618,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""UPDATE"", ""table"": ""product"", ""timestamp"": ""1984-02-01T10:13:37.436972"", ""ip"": ""192.168.3.122"", ""user_id"": ""USR490""}"
+3091,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""AWS key pair: Access=Bearer 9ab0cdabd31c0, Secret=1e382c67788c379c20687a853c447d45ebcbdeef"", ""internal"": true}"
+2640,0,none,table_row,inventory,"product=Lays Classic 90g, quantity=832, reorder_level=93, store=DailyNeeds Bengaluru"
+2367,1,pii,table_row,customer,"customer_name=Siddharth Deshpande, email=upma28@example.org, phone=9540017882, address=73/126, Ramachandran Zila, Chennai-105801, govt_id=XXXXX8364S"
+3444,1,financial,free_text,free_text,"Tax deduction for Aachal Badal: gross ₹293520, TDS ₹29352, net ₹264168. PAN: PPPPP9314U."
+5821,1,credentials,free_text,free_text,The inventory API token expires today. New token: ghp_e9807f7444847c26af849d3d4d7879b294b9
+3672,0,none,table_row,inventory,"product=Pepsi 2L, quantity=985, reorder_level=74, store=FreshCart Delhi"
+5284,1,pii,table_row,customer,"customer_name=Hema Lal, email=pmahajan@example.net, phone=05379502097, address=26/876, Bumb Circle, Siwan 715695, govt_id=773908352118"
+2046,1,pii,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 1, ""customer_name"": ""Sai Mandal"", ""contact"": ""02734666617"", ""review"": ""I am Sai Mandal, my number is 02734666617. Please call me about the Colgate MaxFresh I bought.""}"
+2364,0,none,table_row,product,"product_name=Lays Classic 90g, category=Beverages, price=₹496.15, stock=184"
+2183,1,pii,table_row,customer,"customer_name=Jalsa Prabhakar, email=rushil44@example.net, phone=+911380115576, address=51/398, Pillay Path, Sangli-Miraj & Kupwad 750839, govt_id=SSSSS3907C"
+1206,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 5, ""products_mentioned"": [""MDH Masala""], ""review"": ""Delivery was fast. Haldiram Namkeen was fresh.""}"
+4030,0,none,free_text,free_text,Please check the Amul Butter 500g stock levels at MegaStore Chennai and reorder if below minimum.
+3818,1,hr_medical,free_text,free_text,Advaith Bahl (EMP5466) is on medical leave due to mental health treatment.
+1228,1,pii,table_row,customer,"customer_name=Tanvi Kapur, email=bachittar13@example.org, phone=5704414822, address=H.No. 259, Thaman Path, Anantapur 393974, govt_id=894135128483"
+4753,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""Updated pricing for Household category"", ""body"": ""All price changes take effect from next billing cycle."", ""internal"": true}"
+639,0,none,free_text,free_text,The Staples section promotion ends this Sunday. Mark down prices accordingly.
+5951,1,financial,table_row,employee,"employee_name=Bhavani Sarna, work_email=lohitgaba@dewan.com, salary=₹274300, bank_account=FNGO8368125414528, ifsc=ICIC0175607"
+4575,0,none,table_row,product,"product_name=Haldiram Namkeen, category=Dairy, price=₹815.58, stock=306"
+5212,0,none,json_doc,customer_feedback,"{""type"": ""customer_feedback"", ""rating"": 5, ""products_mentioned"": [""Lays Classic 90g"", ""Fortune Rice 5kg""], ""review"": ""The Lays Classic 90g quality was okay this time.""}"
+5410,1,pii,table_row,customer,"customer_name=Bhavani Sharaf, email=trivediamrita@example.com, phone=4453256721, address=H.No. 109, Pathak Road, Rewa 821655, govt_id=ZZZZZ5230R"
+2910,1,govt_id,free_text,free_text,Vendor GST registration: Lall Group — GSTIN VVVVV8958641782
+892,0,none,table_row,product,"product_name=Aashirvaad Atta 5kg, category=Dairy, price=₹138.42, stock=379"
+1324,1,financial,free_text,free_text,Triveni Patil's salary of ₹103674 to be credited to account TLDV4186482308829 (IFSC: KOTK0096458) by 5th.
+4675,1,hr_medical,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""high"", ""employee_name"": ""Dalaja Vasa"", ""employee_id"": ""EMP2830"", ""complaint"": ""Dalaja Vasa (EMP2830) is on medical leave due to diabetes. Salary continuity requested.""}"
+5263,0,none,free_text,free_text,"New delivery schedule effective from next week. FreshCart Delhi — Monday, Wednesday, Friday."
+2025,1,credentials,json_doc,emails,"{""type"": ""email"", ""subject"": ""URGENT: System credentials update"", ""body"": ""Here is the new API key for the inventory system: AKIAOZDJYGT55V7NNNBF"", ""internal"": true}"
+5952,0,none,table_row,product,"product_name=Pepsi 2L, category=Staples, price=₹60.18, stock=477"
+767,0,none,table_row,inventory,"product=Aashirvaad Atta 5kg, quantity=640, reorder_level=58, store=ValueMart Hyderabad"
+652,1,financial,table_row,employee,"employee_name=Deepa Sarkar, work_email=anamika02@dasgupta-gupta.com, salary=₹104845, bank_account=GJEK5561832621384, ifsc=ICIC0624470"
+65,0,none,free_text,free_text,Please check the Fortune Rice 5kg stock levels at DailyNeeds Bengaluru and reorder if below minimum.
+2091,0,none,table_row,sales,"store=DailyNeeds Bengaluru, total=₹1007.72, items=15, payment=UPI, date=2026-02-04"
+150,1,pii,table_row,customer,"customer_name=Faras Brar, email=fmurthy@example.org, phone=1583746614, address=61, Rege Circle, Mumbai 796668, govt_id=875185711645"
+4823,0,none,json_doc,audit_logs,"{""type"": ""audit_log"", ""action"": ""UPDATE"", ""table"": ""product"", ""timestamp"": ""1979-08-22T00:50:37.591766"", ""ip"": ""192.168.3.148"", ""user_id"": ""USR558""}"
+4485,1,pii,table_row,supplier,"supplier=Walla, Brar and Shroff, contact_email=giriksidhu@shah.info, phone=03329456255, payment_terms=Net30, last_order=₹416798"
+2263,0,none,table_row,sales,"store=ValueMart Hyderabad, total=₹1429.25, items=8, payment=UPI, date=2026-06-13"
+962,1,pii,json_doc,support_tickets,"{""type"": ""support_ticket"", ""channel"": ""email"", ""customer_name"": ""Ekbal Buch"", ""customer_email"": ""hemalkari@example.com"", ""message"": ""Customer Ekbal Buch (hemalkari@example.com) reported unauthorized charge of \u20b91216 on 6011202341326110.""}"
+5910,0,none,free_text,free_text,Reminder: shift change for all billing staff at FreshCart Delhi from next Tuesday.
+1380,0,none,table_row,inventory,"product=Amul Butter 500g, quantity=165, reorder_level=88, store=ValueMart Hyderabad"
+5228,1,govt_id,free_text,free_text,Vendor GST registration: Issac-Lad — GSTIN AAAAA8081726282
+5629,1,credentials,free_text,free_text,The inventory API token expires today. New token: AKIAD2G3N6FRIONWGG35
+483,0,none,json_doc,hr_complaints,"{""type"": ""hr_complaint"", ""severity"": ""medium"", ""department"": ""billing"", ""issue"": ""The billing counter queue is too long on weekends.""}"
+1956,1,financial,table_row,employee,"employee_name=Caleb Mistry, work_email=ckarpe@raju.info, salary=₹96036, bank_account=YNFS6029649910471, ifsc=HDFC0177539"
+1865,0,none,json_doc,emails,"{""type"": ""email"", ""subject"": ""Vendor meeting scheduled for 2026-07-08"", ""body"": ""Please review the attached report and share your feedback by EOD."", ""internal"": true}"
+739,0,none,free_text,free_text,Inventory audit at ValueMart Hyderabad completed. No discrepancies found.
+125,1,pii,free_text,free_text,"Loyalty member Mitali Hegde — contact: riya62@example.com, mobile: 4292645633. Redeeming 2716 points."

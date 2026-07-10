@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-07-09 21:43:58",
+  "passed": 9,
+  "total": 10,
+  "results": {
+    "NVIDIA GPU": {
+      "status": "pass",
+      "detail": "NVIDIA GeForce RTX 3060 | VRAM 658/12288 MiB | 46\u00b0C"
+    },
+    "Ollama daemon": {
+      "status": "pass",
+      "detail": "running | models: nomic-embed-text:latest, phi3:mini, qwen3:14b"
+    },
+    "qwen3:14b inference": {
+      "status": "pass",
+      "detail": "\"How are you?\""
+    },
+    "phi3:mini inference": {
+      "status": "pass",
+      "detail": "\"Hello! How do you say it? In three words, as requested: \"Greetings warmly!\"\""
+    },
+    "nomic-embed-text": {
+      "status": "pass",
+      "detail": "nomic-embed-text \u2192 768-dim vector"
+    },
+    "GPU VRAM (post-inference)": {
+      "status": "pass",
+      "detail": "4811 MiB VRAM in use | GPU util 40%"
+    },
+    "PostgreSQL": {
+      "status": "fail",
+      "detail": "connection to server at \"localhost\" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user \"shivam\"\nconnection to server at \"localhost\" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user \"shivam\"\n"
+    },
+    "MongoDB": {
+      "status": "pass",
+      "detail": "MongoDB 7.x | insert+find OK | doc: hello world"
+    },
+    "Qdrant": {
+      "status": "pass",
+      "detail": "Qdrant running | upsert+query OK | hit: 'hello world'"
+    },
+    "Neo4j": {
+      "status": "pass",
+      "detail": "Neo4j running | create+match OK | node: 'hello world'"
+    }
+  }
+}
