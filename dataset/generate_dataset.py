@@ -64,6 +64,85 @@ def salary():
         random.randint(130000, 500000),
     ])
 
+
+# ─── Real-world noise ─────────────────────────────────────────────────────────
+# Templated text is too clean — real records have typos, inconsistent casing,
+# shorthand, redaction, and missing fields. Applied to a fraction of examples
+# so the classifier can't just pattern-match tidy formatting.
+
+KEYBOARD_NEIGHBORS = {
+    "a": "sq", "b": "vn", "c": "xv", "d": "sf", "e": "wr", "f": "dg",
+    "g": "fh", "h": "gj", "i": "uo", "j": "hk", "k": "jl", "l": "k",
+    "m": "n", "n": "bm", "o": "ip", "p": "o", "q": "wa", "r": "et",
+    "s": "ad", "t": "ry", "u": "yi", "v": "cb", "w": "qe", "x": "zc",
+    "y": "tu", "z": "x",
+}
+
+def typo(text, rate=0.02):
+    """Randomly swap/drop/fat-finger a handful of characters."""
+    chars = list(text)
+    for i in range(len(chars)):
+        if chars[i].isalpha() and random.random() < rate:
+            kind = random.choice(["drop", "swap", "neighbor", "double"])
+            lower = chars[i].lower()
+            if kind == "drop":
+                chars[i] = ""
+            elif kind == "swap" and i < len(chars) - 1:
+                chars[i], chars[i + 1] = chars[i + 1], chars[i]
+            elif kind == "neighbor" and lower in KEYBOARD_NEIGHBORS:
+                chars[i] = random.choice(KEYBOARD_NEIGHBORS[lower])
+            elif kind == "double":
+                chars[i] = chars[i] * 2
+    return "".join(chars)
+
+def messy_case(text):
+    style = random.choice(["lower", "upper", "sentence", "random_word"])
+    if style == "lower":
+        return text.lower()
+    if style == "upper":
+        return text.upper()
+    if style == "random_word":
+        words = text.split(" ")
+        idx = random.randrange(len(words)) if words else 0
+        if words:
+            words[idx] = words[idx].upper() if random.random() < 0.5 else words[idx].lower()
+        return " ".join(words)
+    return text  # sentence case = leave as-is
+
+def messy_whitespace(text):
+    # extra spaces, missing space after commas/colons, stray tabs, trailing space
+    text = re.sub(r",\s*", lambda m: "," + ("" if random.random() < 0.4 else "  "), text)
+    if random.random() < 0.3:
+        text = re.sub(r" ", "  ", text, count=random.randint(1, 3))
+    if random.random() < 0.2:
+        text = text + " "
+    return text
+
+def messy_abbrev(text):
+    replacements = {
+        "phone": random.choice(["ph", "ph.", "mob", "contact no"]),
+        "email": random.choice(["mail", "e-mail", "eml"]),
+        "salary": random.choice(["sal", "sal.", "pay"]),
+        "employee": random.choice(["emp", "emp."]),
+        "customer": random.choice(["cust", "cx"]),
+        "address": random.choice(["addr", "addr."]),
+        "account": random.choice(["a/c", "acct"]),
+    }
+    for full, short in replacements.items():
+        if full in text.lower() and random.random() < 0.5:
+            text = re.sub(full, short, text, count=1, flags=re.IGNORECASE)
+    return text
+
+def add_noise(text):
+    """Apply 1-3 realistic corruptions to a text sample. Preserves label/meaning."""
+    ops = random.sample([messy_case, messy_whitespace, messy_abbrev, typo], k=random.randint(1, 3))
+    for op in ops:
+        try:
+            text = op(text)
+        except Exception:
+            pass
+    return text
+
 STORES   = ["FreshMart Andheri", "QuickSave Pune", "DailyNeeds Bengaluru",
             "MegaStore Chennai", "ValueMart Hyderabad", "FreshCart Delhi"]
 PRODUCTS = ["Amul Butter 500g", "Tata Salt 1kg", "Aashirvaad Atta 5kg",
