@@ -21,6 +21,41 @@ in a visual dashboard.
 
 ---
 
+## Why This Matters (The Real-World Problem)
+
+**RAG agents are exploding right now — and that's exactly the problem.**
+
+Every company is racing to connect LLMs and RAG agents to their internal
+databases. It's a huge advantage: an employee can ask *"what were last quarter's
+sales in Pune?"* in plain English and get an instant answer, with no SQL, no
+analyst, no waiting.
+
+But the very thing that makes a RAG agent useful — **it can read everything** —
+is also what makes it dangerous: **it can expose everything.** The same agent
+that answers a sales question can, if nobody is guarding it, just as easily
+answer *"what is the store manager's salary?"* or *"give me a customer's phone
+number and bank account."* The sensitive data was always sitting in the
+database, mixed in with the safe data — the AI agent just made it trivially easy
+to pull out.
+
+> **The advantage and the risk are the same capability.** Connecting AI to
+> company data unlocks enormous value *and* turns every unguarded database into a
+> potential leak. That is the central tension of enterprise AI in 2026.
+
+This is now a legal problem too. Under India's **DPDP Act 2023** (and GDPR
+globally), a company is responsible for knowing where its sensitive data lives
+and controlling who — or what — can access it. "The AI agent leaked it" is not a
+defense.
+
+**This platform is the guardrail.** Before you point an AI agent at your data,
+you need to *know what's sensitive in there.* It scans the databases, uses a
+fine-tuned classifier to flag sensitive records (PII, financial, credentials,
+government IDs), explains *why* each one is risky, and shows on a live dashboard
+**who has access to what** — so the value of AI-on-your-data can be unlocked
+without the leak. It's data governance built for the RAG era.
+
+---
+
 ## How the 4 Subjects Connect
 
 ```
