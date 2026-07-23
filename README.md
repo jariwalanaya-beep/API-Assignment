@@ -287,6 +287,25 @@ All inference is local — no cloud API calls needed after setup.
 
 ---
 
+## Use It On Your Own Database
+
+The classifier is **schema-agnostic** — it takes text in and returns
+sensitive/not-sensitive, so it works on any database. To point the platform at
+your own data instead of the seeded demo:
+
+1. **Set your connection details** (no code change — `db/config.py` reads env vars):
+   ```bash
+   export PG_HOST=your-host PG_USER=you PG_PASSWORD=... PG_DBNAME=yourdb
+   export MONGO_URI="mongodb://your-host:27017/"
+   ```
+2. **Map your tables/collections** in [api/scanner.py](api/scanner.py) — edit
+   `PG_TABLES` (table → columns to scan) and `MONGO_COLLECTIONS` (collection →
+   text field). That's the only code that knows your schema.
+3. Start the API and hit `GET /audit-report` — it now scans *your* database.
+
+The model itself never changes; only the connection config and the scan map do.
+To classify ad-hoc text without any database, just call `POST /classify`.
+
 ## Subject Mapping (for report)
 
 This project satisfies 4 separate college assignments simultaneously:

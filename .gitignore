@@ -17,12 +17,18 @@ env/
 # Dataset files (large — regenerate with dataset/generate_dataset.py)
 dataset/data/
 
-# Trained model weights & adapters (large — store in Drive/HuggingFace)
-ml/models/
+# Trained model weights (large). The base phi3-mini (~7GB) stays out — download
+# it from HuggingFace (see ml/README.md). The fine-tuned LoRA adapter (~96MB) IS
+# tracked so the repo ships a ready-to-use model.
+ml/models/*
+!ml/models/phi3-mini-sensitive-lora/
 ml/outputs/
 ml/checkpoints/
 nlp/vectors/
 nlp/index/
+
+# Runtime logs from run_all.sh
+.run/
 
 # Environment secrets
 .env

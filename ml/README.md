@@ -14,6 +14,16 @@ Fine-tune `phi3:mini` (via LoRA/QLoRA) to classify text as:
 - Evaluation: accuracy, precision, recall, F1, confusion matrix
 - Baseline comparison: fine-tuned model vs raw phi3:mini (zero-shot prompting)
 
+## Base model (not in git — 7GB)
+The fine-tuned LoRA adapter is included in this repo, but it needs the base
+`phi3-mini` model to run. Download it once into `ml/models/phi3-mini-base/`:
+
+```bash
+../setup/venv/bin/hf download microsoft/Phi-3-mini-4k-instruct \
+  --local-dir ml/models/phi3-mini-base
+```
+(Any `Phi-3-mini-4k-instruct` snapshot works — the adapter attaches to it.)
+
 ## Input
 `../dataset/data/train.jsonl` — 4200 labeled examples
 
