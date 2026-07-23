@@ -30,4 +30,9 @@ A single-page web dashboard that shows everything in one view.
 - **Requests** — calls the FastAPI backend
 
 ## Status
-🔲 Coming in Phase 5
+✅ Complete — `dashboard/app.py` (Streamlit + Plotly). Every panel reads live
+data from the API: KPI tiles, flagged-by-type / -database / -source bar charts,
+GPU + DB health, the Neo4j access-risk breakdown, a flagged-records table, and
+interactive **classify** + **RAG chat** tools. Colorblind-safe palette.
+
+Run (API must be up): `../setup/venv/bin/python3 -m streamlit run dashboard/app.py`

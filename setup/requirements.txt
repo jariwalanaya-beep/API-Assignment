@@ -4,3 +4,22 @@ qdrant-client
 neo4j
 ollama
 requests
+faker
+
+# ML (Phase 2)
+torch
+transformers
+peft
+bitsandbytes
+datasets
+scikit-learn
+accelerate
+
+# API (Phase 4)
+fastapi
+uvicorn[standard]
+
+# Dashboard (Phase 5)
+streamlit
+plotly
+pandas

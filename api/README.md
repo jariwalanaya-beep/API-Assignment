@@ -44,4 +44,11 @@ curl -X POST http://localhost:8000/classify \
 - **Pydantic** — data validation
 
 ## Status
-🔲 Coming in Phase 4
+✅ Complete — all 5 endpoints live and verified. Run:
+`../setup/venv/bin/python3 -m uvicorn api.main:app` then open `/docs`.
+
+## Layout
+- `main.py` — app assembly + lifespan (loads classifier once)
+- `routes/` — `classify.py`, `audit.py`, `chat.py`, `graph.py`, `health.py`
+- `scanner.py` — the live DB audit scanner
+- `schemas.py` — Pydantic request/response models

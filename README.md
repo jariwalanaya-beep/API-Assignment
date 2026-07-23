@@ -183,13 +183,17 @@ AI-Data-Governance-Platform/
 
 | Phase | Description | Status |
 |-------|-------------|--------|
-| **Phase 0** | Environment setup (Ollama, 4 DBs, GPU verification) | ✅ 9/10 (Postgres auth pending) |
-| **Phase 1** | Synthetic dataset: 6000 labeled examples | ✅ Complete |
-| **Phase 2** | Fine-tune phi3:mini classifier (LoRA) | 🔲 Next |
-| **Phase 3** | NLP: RAG pipeline + entity extraction | 🔲 Pending |
-| **Phase 4** | FastAPI server with all endpoints | 🔲 Pending |
-| **Phase 5** | Dashboard: charts, risk heatmap, GPU stats | 🔲 Pending |
-| **Phase 6** | Benchmarking report | 🔲 Pending |
+| **Phase 0** | Environment setup (Ollama, 4 DBs, GPU verification) | ✅ Complete (10/10) |
+| **Phase 1** | Synthetic dataset: 6000 labeled examples (+ hard cases & noise) | ✅ Complete |
+| **Phase 2** | Fine-tune phi3:mini classifier (LoRA) — **F1 1.00 vs 0.16 baseline** | ✅ Complete |
+| **Phase 3** | NLP: RAG pipeline + entity extraction + risk explainer | ✅ Complete |
+| **Phase 4** | FastAPI server — all 5 endpoints live, Swagger at `/docs` | ✅ Complete |
+| **Phase 5** | Dashboard: live risk charts, GPU stats, classify + RAG tools | ✅ Complete |
+| **Phase 6** | Benchmark report ([ml/benchmark_report.md](ml/benchmark_report.md)) | ✅ Complete |
+
+All 4 databases are seeded with a coherent synthetic supermarket dataset, so
+`/audit-report` performs a **real live scan** (not a file read). See "Running the
+full stack" below.
 
 ---
 
@@ -216,6 +220,45 @@ venv/bin/python3 verify_phase0.py
 cd ../dataset
 ../setup/venv/bin/python3 generate_dataset.py
 ```
+
+---
+
+## Running the Full Stack
+
+From the project root, using the venv at `setup/venv`:
+
+```bash
+# 0. Databases up (Postgres service + 3 Docker containers)
+sudo bash setup/setup_postgres.sh              # one-time: fixes PG auth
+docker start mongo-local qdrant-local neo4j-local
+
+# 1. Seed all 4 databases with the synthetic supermarket data
+setup/venv/bin/python3 -m db.seed
+
+# 2. Train + evaluate the classifier (Phase 2)
+setup/venv/bin/python3 ml/train.py             # ~38 min on RTX 3060
+setup/venv/bin/python3 ml/evaluate.py
+
+# 3. Start the API (loads the classifier once; open http://localhost:8000/docs)
+PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True \
+  setup/venv/bin/python3 -m uvicorn api.main:app --host 127.0.0.1 --port 8000
+
+# 4. Start the dashboard (in another terminal; needs the API up)
+setup/venv/bin/python3 -m streamlit run dashboard/app.py
+```
+
+**VRAM note (12GB GPU):** the API keeps the 4-bit classifier resident (~3GB).
+Ollama unloads its models after each call (`OLLAMA_KEEP_ALIVE=0`) so the embed
+model and `qwen3:14b` never contend for VRAM with the classifier.
+
+### API endpoints
+| Method | Endpoint | Engine |
+|--------|----------|--------|
+| `POST` | `/classify` | ML classifier + entity detector + risk explainer |
+| `GET`  | `/audit-report` | live scan of PostgreSQL + MongoDB |
+| `POST` | `/chat-doc` | RAG over policy docs (Qdrant + qwen3:14b) |
+| `GET`  | `/risk-graph` | Neo4j access-risk graph |
+| `GET`  | `/health` | GPU stats + DB connectivity + model state |
 
 ---
 

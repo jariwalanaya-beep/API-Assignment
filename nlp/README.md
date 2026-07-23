@@ -27,4 +27,9 @@ When the ML classifier flags a record as sensitive, NLP explains *why* in plain 
 - Uses `qwen3:14b` as the generator
 
 ## Status
-🔲 Coming in Phase 3
+✅ Complete. Modules:
+- `entity_detector.py` — regex NER for email/phone/PAN/Aadhaar/IFSC/bank/API-key
+- `rag_pipeline.py` — embed → Qdrant retrieve → qwen3:14b answer with citations
+- `risk_explainer.py` — plain-English "why is this risky?" + severity scoring
+
+Try: `../setup/venv/bin/python3 nlp/rag_pipeline.py "What data is sensitive?"`

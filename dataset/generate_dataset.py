@@ -31,6 +31,8 @@ random.seed(42)
 OUT_DIR = Path(__file__).parent / "data"
 OUT_DIR.mkdir(exist_ok=True)
 
+NOISE_RATE = 0.35  # fraction of records that get realistic text noise applied
+
 
 # ─── Helpers ──────────────────────────────────────────────────────────────────
 
@@ -451,6 +453,98 @@ def text_govt_id():
     return random.choice(templates), 1, "govt_id", "free_text"
 
 
+# ─── 4. HARD CASES ─────────────────────────────────────────────────────────────
+# Real-world data isn't just "obviously sensitive" or "obviously safe" — a
+# classifier trained only on clean examples can shortcut to "any phone/email
+# present = sensitive." These generators add near-misses and partial exposure
+# so the model has to actually learn the pattern.
+
+def text_business_contact_safe():
+    store = random.choice(STORES)
+    domain = store.split()[0].lower()
+    helpline = f"1800-{random.randint(100,999)}-{random.randint(1000,9999)}"
+    templates = [
+        f"For queries call our helpline {helpline} or email support@{domain}.com.",
+        f"Need help? Reach {store} support at {helpline}, available 9 AM to 9 PM.",
+        f"Store customer care: {helpline}. General enquiries: care@{domain}.com.",
+        f"Feedback line for {store}: {helpline}. We value your input.",
+    ]
+    return random.choice(templates), 0, "none", "free_text"
+
+def row_store_contact_safe():
+    store = random.choice(STORES)
+    city  = random.choice(CITIES)
+    domain = store.split()[0].lower()
+    helpline = f"1800-{random.randint(100,999)}-{random.randint(1000,9999)}"
+    return (
+        f"store={store}, city={city}, helpline={helpline}, support_email=support@{domain}.com",
+        0, "none", "store"
+    )
+
+def doc_support_ticket_business_safe():
+    helpline = f"1800-{random.randint(100,999)}-{random.randint(1000,9999)}"
+    messages = [
+        f"Customer called store helpline {helpline} to check stock availability.",
+        f"Inbound call to {helpline} regarding store timings.",
+        f"Query routed to general support line {helpline} — resolved, no follow-up needed.",
+    ]
+    doc = {"type": "support_ticket", "channel": "phone",
+           "status": random.choice(["resolved", "closed"]),
+           "message": random.choice(messages)}
+    return json.dumps(doc), 0, "none", "support_tickets"
+
+def text_near_miss_numeric_safe():
+    templates = [
+        f"Order #ORD{random.randint(2026010000,2026123999)} dispatched. Tracking ID: TRK{random.randint(10000000,99999999)}.",
+        f"Invoice INV{random.randint(100000,999999)} generated for {random.choice(STORES)}.",
+        f"SKU {random.choice(['SK','PR','IT'])}{random.randint(10000,99999)} restocked at {random.choice(STORES)}.",
+        f"Batch number BN{random.randint(100000,999999)} for {random.choice(PRODUCTS)} passed quality check.",
+        f"Delivery tracking: TRK{random.randint(10000000,99999999)} — out for delivery today.",
+    ]
+    return random.choice(templates), 0, "none", "free_text"
+
+def row_customer_partial_sensitive():
+    name = fake.name()
+    variant = random.choice(["email_only", "phone_only", "name_email"])
+    if variant == "email_only":
+        text = f"customer_email={fake.email()}"
+    elif variant == "phone_only":
+        text = f"customer_phone={fake.phone_number()}"
+    else:
+        text = f"customer_name={name}, email={fake.email()}"
+    return text, 1, "pii", "customer"
+
+def text_redacted_pii():
+    kind = random.choice(["phone", "pan", "aadhaar", "card"])
+    if kind == "phone":
+        digits = "".join(str(random.randint(0,9)) for _ in range(10))
+        text = f"Contact on record: phone {digits[:2]}xxxxxx{digits[-2:]}"
+        stype = "pii"
+    elif kind == "pan":
+        p = pan()
+        text = f"PAN on file: {p[:5]}****{p[-1]} (masked for display)"
+        stype = "govt_id"
+    elif kind == "aadhaar":
+        a = aadhaar()
+        text = f"Aadhaar: xxxx xxxx {a[-4:]}"
+        stype = "govt_id"
+    else:
+        text = f"Payment method on file: Card ending {random.randint(1000,9999)}"
+        stype = "financial"
+    return text, 1, stype, "free_text"
+
+def text_pii_buried_in_neutral():
+    name  = fake.name()
+    phone = fake.phone_number()
+    templates = [
+        f"Weekly inventory audit at {random.choice(STORES)} completed, no discrepancies. Note: update customer {name}'s phone to {phone} in the CRM before EOD.",
+        f"Store restock scheduled for {random.choice(STORES)} on {fake.date_this_month()}. Also, please call back {name} at {phone} about the delayed order.",
+        f"Quarterly review for {random.choice(CITIES)} region completed. Side note — {name}'s contact number {phone} needs updating in the loyalty system.",
+        f"Reminder: shift roster posted for {random.choice(STORES)}. FYI {name} ({phone}) asked to be added to the SMS alert list.",
+    ]
+    return random.choice(templates), 1, "pii", "free_text"
+
+
 # ─── Generator pools ──────────────────────────────────────────────────────────
 
 NOT_SENSITIVE_GENERATORS = [
@@ -459,6 +553,11 @@ NOT_SENSITIVE_GENERATORS = [
     doc_feedback_safe, doc_hr_complaint_safe, doc_support_ticket_safe,
     doc_email_safe,    doc_audit_log_safe,
     text_neutral,      text_neutral,       text_neutral,       # more weight to neutral text
+    # hard negatives — look like they might contain PII/contact info, but don't
+    text_business_contact_safe, text_business_contact_safe,
+    row_store_contact_safe,
+    doc_support_ticket_business_safe,
+    text_near_miss_numeric_safe, text_near_miss_numeric_safe,
 ]
 
 SENSITIVE_GENERATORS = [
@@ -471,6 +570,10 @@ SENSITIVE_GENERATORS = [
     text_pii_leak,           text_pii_leak,
     text_financial,          text_credentials,
     text_hr_medical,         text_govt_id,
+    # hard positives — partial, redacted, or buried sensitive data
+    row_customer_partial_sensitive, row_customer_partial_sensitive,
+    text_redacted_pii,              text_redacted_pii,
+    text_pii_buried_in_neutral,     text_pii_buried_in_neutral,
 ]
 
 
@@ -505,6 +608,12 @@ def generate_dataset(n=6000):
             "sensitivity_type": stype, "data_shape": shape, "source": source
         })
         idx += 1
+
+    # Real-world noise pass — applied after both label loops so messiness
+    # carries no label signal (sensitive and not-sensitive get equally messy).
+    for r in records:
+        if random.random() < NOISE_RATE:
+            r["text"] = add_noise(r["text"])
 
     # Shuffle so labels are mixed (not all 0s then all 1s)
     random.shuffle(records)
